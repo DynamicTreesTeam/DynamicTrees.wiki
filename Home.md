@@ -1,5 +1,8 @@
 Welcome to the DynamicTrees wiki!
 
+<b>Testing</b>
+
+[[images/vanilla.svg]]
+
 [[images/chambers1.png]]
 
-<b style="color:#2e3436;">Testing</b>
