@@ -6,7 +6,7 @@ Welcome to the DynamicTrees wiki!
 
 [[/images/vanilla.svg]]
 
-<img src="/images/chambers1.png"/>
+<img src="images/chambers1.png"/>
 
 [[/images/chambers1.png]]
 
