@@ -2,7 +2,8 @@ Welcome to the DynamicTrees wiki!
 
 <b>Testing</b>
 
-<img src="./images/vanilla.svg?sanitize=true">
+![Alt text](./images/vanilla.svg)
+<img src="./images/vanilla.svg">
 
 [[images/vanilla.svg]]
 
