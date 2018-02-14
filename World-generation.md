@@ -8,11 +8,9 @@
 
 <a href="http://minecraft.wikia.com/wiki/Chunk"><img src="images/chunk.png" align="right" title="An example of a chunk.  http://minecraft.wikia.com/wiki/Chunk"/></a>
 
-
-
-<p>
 A [Minecraft Chunk](http://minecraft.wikia.com/wiki/Chunk) is a data structure that holds blocks and allows Minecraft to deal with large amounts of blocks as a unit. A chunk is 16x16x128 blocks in size. Minecraft chunks are created on demand by the server.  This usually is the result of the player approaching the chunk coordinates. A chunk is generated, filled with terrain, then populated(decorated) in various stages. When the chunk is no longer needed(player left area, chunk loader disabled, etc) then the chunk data will be written to disk and the memory it occupied is freed. When the chunk is approached again Minecraft will check if it exists on disk first and load it instead of recreating it via the generation process.
-</p>
+
+
 <p>
 When Minecraft needs a chunk it requests it from the <code>ChunkProviderGenerate.provideChunk(...)</code> function.  If the chunk hasn't been created then <code>ChunkProviderServer.OriginalLoadChunk(...)</code> will create a new chunk and populate it with stone according to the height map and/or terrain build rules for the chunk.  Next <code>Chunk::PopulateChunk()</code> checks the chunk layout and populates(adds decorations) if conditions are right.  Next the function <code>ChunkProviderServer.populate(...)</code> will run to fill the chunk with ore, trees, etc if the chunk hasn't already been populated.
 Finally, once <code>ChunkProviderServer.populate(...)</code> has completed decoration the function <code>GameRegistry.generateWorld(...)</code> will run for mods wishing to capture the event.
