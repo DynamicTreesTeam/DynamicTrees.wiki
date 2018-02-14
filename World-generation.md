@@ -140,14 +140,10 @@ Chunk Tree Cells
 
 <img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/cells.svg?sanitize=true">
 
-<p>
 The existance and/or type of a single tree in each <span class="idea cell">cell</span> is decided at random depending on the forest density of the biome, the biome type, and the presence of soil at the location.  In order to prevent the look of being created in a grid the position of each tree is "jostled" by adding a random small amount(0-2 blocks) on each x and z axis. This amount is not large enough to push it into a neighboring 4x4 tree <span class="idea cell">cell</span>.  Viola! Tree trunks can't touch each other.  An artifact of this algorithm is that rows 4,8,12, and 16 in every chunk on the x and z axis never generate trees but it's not that noticable.
-</p>
 
-<div class="round"><table>
-<thead><th>Vanilla Tree World Generation</th></thead>
-<tr><td><img src="vanilla.svg"/></td></tr>
-</table></div>
+<img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/vanilla.svg?sanitize=true">
+_Vanilla Tree World Generation_
 
 <ol>
 <li>The cells of the stage are populated in this order</li>
