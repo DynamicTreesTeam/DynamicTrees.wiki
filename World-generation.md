@@ -72,9 +72,8 @@ The decorator object is responsible for all generated content.  The heart of the
 
 Each one of these can be interrupted or overridden by mods.  If you are interested in changing how trees are created then the TREE decorate event should targeted.
 A decorate event can be captured with an event handler like so:
-</p>
-<div style="background:white;border:1px solid grey;padding: 5px;">
-<code style=border:none;"><pre>
+
+`
 public class DecorateEventHandler {
     @SubscribeEvent(priority=EventPriority.NORMAL, receiveCanceled=true)
     public void onEvent(DecorateBiomeEvent.Decorate event) {
@@ -84,41 +83,31 @@ public class DecorateEventHandler {
         }
     }
 }
-</pre></code>
-</div>
-<p>
+`
 And the event handler can be registered like so:
-<code>
-MinecraftForge.TERRAIN_GEN_BUS.register(new DecorateEventHandler());
-</code>
-</p>
-<p>
+`MinecraftForge.TERRAIN_GEN_BUS.register(new DecorateEventHandler());`
+
+
 After the decorator has finished it's task then the biome generator runs a few more routines to wrap up the creation process:
-<ul>
-	<li>ANIMALS (via <code>SpawnerAnimals.performWorldGenSpawning(...)</code>)</li>
-	<li>ICE</li>
-	<li><code>PopulateChunkEvent.Post(...)</code> event is generated for mods</li>
-</ul>
 
-</p>
-<br/>
+* ANIMALS (via `SpawnerAnimals.performWorldGenSpawning(...)`)
+* ICE
+* `PopulateChunkEvent.Post(...)` event is generated for mods
 
-<h2>Trees</h2>
-<p>
+
+## Trees
+
 The process of the decorator filling the chunks with goodies and pretties is fairly simple.  It picks a random spot in the chunk and replaces the blocks with something else.  This works great for ores and flowers and things that take up a single block but what if you are creating a multiblock structure such as a tree?  The blocks the tree is composed of can cross the chunk boundry and you can't be sure that there's a chunk there at all!  Attempting to create blocks in an uninitialized block can create huge performance issues or worse it can potentially crash the entire game.
-</p>
-<p>
+
 One possible solution to this problem is to precheck that the random placement of the whole tree fits comfortably in one chunk and does not cross the boundry into a neighboring chunk.  The problem of this approach is that the pattern of trees on the landscape would look unnatural with obvious empty rows going from east to west and north to south.  Human pattern recognition is powerful and the results would be noticed immediately even from inside the forest.
 Another solution is to use hashes for tree placement and just build partial trees that fit into the chunk and count on the rest of the tree being built from the same hash in the neighboring chunk later.  This would solve the unnatural placement problem but would mean building the tree potentially four times if it was on the intersectional corners of four chunks. It also adds unecessary complications to the code base.
-</p>
-<p>
-Yet another solution is to simply check that all 8 of the surrounding chunks exist before we even place a single tree.  If all 8 don't exist then flag the chunk as undecorated and refuse to decorate it until they do exist.  By confirming that all boundries have valid chunks we can build structures that go over the boundry up to 16 blocks before we potentially encounter an uninitialized chunk. This means we can make some pretty big structures comfortably however this solution is also not without it's problems. We have no idea if trees have already been created in the neighboring chunk.  We could be generating trees over existing trees in the neighboring chunks and make terribly broken looking generation.  We could solve this by detecting existing trees by checking for key blocks that make up the trees but we are needlessly wasting cycles.  We could store all of the tree positions in memory and check that way but it's hard to get around the performance issue caused by this bad design choice.  Maybe a solution could be created using hashes and hashmaps but these solutions carry memory space problems and code complexity with them.
-</p>
-<p>
-The solution that minecraft uses is sort of like the adjacent chunk check previously mentioned with a slight variation to prevent tree collisions.  When Minecraft is about to decorate a chunk it checks for existing chunks to the south(z+1),the east(x+1), and the southeast(x+1,z+1).  If these conditions are met then Minecraft will decorate the chunk and flag it as decorated, if not then the chunk's decorated flag will remain false until it can be decorated at some other time.  Once it has been established that these 3 other chunks exist the tree decorator will offset its 16x16 "build volume" for the trees by +8 blocks on the x and z axis.  In a sort of virtual 16x16 chunk that spans between the centers of all 4 chunks there is a safe zone where trees can be built without running the risk of running into uninitialized chunks provided that the trees are sufficiently small.  This solves the chunk "overflow" problem.
-</p>
-<p>
 
+
+Yet another solution is to simply check that all 8 of the surrounding chunks exist before we even place a single tree.  If all 8 don't exist then flag the chunk as undecorated and refuse to decorate it until they do exist.  By confirming that all boundries have valid chunks we can build structures that go over the boundry up to 16 blocks before we potentially encounter an uninitialized chunk. This means we can make some pretty big structures comfortably however this solution is also not without it's problems. We have no idea if trees have already been created in the neighboring chunk.  We could be generating trees over existing trees in the neighboring chunks and make terribly broken looking generation.  We could solve this by detecting existing trees by checking for key blocks that make up the trees but we are needlessly wasting cycles.  We could store all of the tree positions in memory and check that way but it's hard to get around the performance issue caused by this bad design choice.  Maybe a solution could be created using hashes and hashmaps but these solutions carry memory space problems and code complexity with them.
+
+The solution that minecraft uses is sort of like the adjacent chunk check previously mentioned with a slight variation to prevent tree collisions.  When Minecraft is about to decorate a chunk it checks for existing chunks to the south(z+1),the east(x+1), and the southeast(x+1,z+1).  If these conditions are met then Minecraft will decorate the chunk and flag it as decorated, if not then the chunk's decorated flag will remain false until it can be decorated at some other time.  Once it has been established that these 3 other chunks exist the tree decorator will offset its 16x16 "build volume" for the trees by +8 blocks on the x and z axis.  In a sort of virtual 16x16 chunk that spans between the centers of all 4 chunks there is a safe zone where trees can be built without running the risk of running into uninitialized chunks provided that the trees are sufficiently small.  This solves the chunk "overflow" problem.
+
+<p>
 <div class="round"><table>
 <thead><th>Chunk Population Zones</th></thead>
 <tr><td><img src="zones.svg"/></td></tr>
