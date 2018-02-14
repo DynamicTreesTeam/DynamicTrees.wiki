@@ -107,21 +107,16 @@ Yet another solution is to simply check that all 8 of the surrounding chunks exi
 
 The solution that minecraft uses is sort of like the adjacent chunk check previously mentioned with a slight variation to prevent tree collisions.  When Minecraft is about to decorate a chunk it checks for existing chunks to the south(z+1),the east(x+1), and the southeast(x+1,z+1).  If these conditions are met then Minecraft will decorate the chunk and flag it as decorated, if not then the chunk's decorated flag will remain false until it can be decorated at some other time.  Once it has been established that these 3 other chunks exist the tree decorator will offset its 16x16 "build volume" for the trees by +8 blocks on the x and z axis.  In a sort of virtual 16x16 chunk that spans between the centers of all 4 chunks there is a safe zone where trees can be built without running the risk of running into uninitialized chunks provided that the trees are sufficiently small.  This solves the chunk "overflow" problem.
 
-<p>
-<div class="round"><table>
-<thead><th>Chunk Population Zones</th></thead>
-<tr><td><img src="zones.svg"/></td></tr>
-</table></div><br/>
+<img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/zones.svg?sanitize=true">
+_Chunk Population Zones: active, lot, arena, and stage.  These terms are utter contrivances but should be helpful in describing the layout._
 
-<i>Zones: active, lot, arena, and stage.  These terms are utter contrivances but should be helpful in describing the layout.</i><br/>
-<ul>
-<li>The <span class="idea active">active</span> zone is the 16x16 chunk being (potentially) decorated at the moment.</li>
-<li>The <span class="idea lot">lot</span> zone includes all of the surrounding chunks around the active chunk and the active chunk itself.</li>
-<li>The <span class="idea arena">arena</span> zone is the 4 chunks that are made up of the active chunk and it's neighoring chunks to the south, east, and southeast.</li>
-<li>The <span class="idea stage">stage</span> zone is a virtual 16x16 "chunk" that straddles the chunk intersection in the middle of the arena.</li>
-</ul>
+* The <span class="idea active">active</span> zone is the 16x16 chunk being (potentially) decorated at the moment.
+* The <span class="idea lot">lot</span> zone includes all of the surrounding chunks around the active chunk and the active chunk itself.
+* The <span class="idea arena">arena</span> zone is the 4 chunks that are made up of the active chunk and it's neighoring chunks to the south, east, and southeast.
+* The <span class="idea stage">stage</span> zone is a virtual 16x16 "chunk" that straddles the chunk intersection in the middle of the arena.
+
 All of the chunks that make up the arena must exist before a stage can be created.
-</p>
+
 
 <code>Chunk::PopulateChunk()</code> checks the entire <span class="idea lot">lot</span> in 4 steps. At each step it checks for the existance of neighboring chunks that can make up an <span class="idea arena">arena</span> and potentially decorates the <span class="idea stage">stages</span> of up to 4 chunks if those neighbors exist.<br/>
 <br/>
