@@ -1,10 +1,8 @@
-<body>
-
 <div class="content">
 
-<h1>How does minecraft do it?</h1>
+#How does minecraft do it?
 
-<h2>World Gen Overview</h2>
+##World Gen Overview
 
 <h3>Chunks</h3>
 <a href="http://minecraft.wikia.com/wiki/Chunk"><img src="chunk.png" style="float:right" title="An example of a chunk.  http://minecraft.wikia.com/wiki/Chunk"/></a>
@@ -489,5 +487,3 @@ Notice that circles are generated everywhere, even over the ocean.
 </table></div>
 
 </div>
-
-</body>
