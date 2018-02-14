@@ -152,100 +152,77 @@ Vanilla Tree World Generation
 1. Positions are moved on the x and z axis randomly by 0 to 2. The dotted lines show the allowable range.
 1. Trees are constructed from logs and leaves if space if available
 
-<p>
-<i>If  you play with the mod Pam's Harvestcraft you'll see what happens when a tree is placed into the world after vanilla tree generation has occured.  Harvestcraft trees can spawn directly next to an existing tree or even write over it completely because of the difficulty in detecting existing trees.  The modder obviously decided that it's not worth the difficulty of detecting existing trees and just leave it to chance.</i> 
+If  you play with the mod Pam's Harvestcraft you'll see what happens when a tree is placed into the world after vanilla tree generation has occured.  Harvestcraft trees can spawn directly next to an existing tree or even write over it completely because of the difficulty in detecting existing trees.  The modder obviously decided that it's not worth the difficulty of detecting existing trees and just leave it to chance.
 Large Minecraft trees also follow this rule. Neighboring trees are simply written over.  Minecraft tree vertical positioning is done by looking for the highest block in the column of blocks at the decided upon x, z world coordinates.  We will also use this method for deciding our vertical(y axis) world position.
-</p>
-<p>
+
 There are times when generating a tree could cause it to intersect unaturally with the landscape.  In order to prevent this the Minecraft tree building algorithm will inspect the rectangular prism shaped volume for blocks that are not leaves, logs, or air.  If the algorithm finds any other block type it will jam and the tree will not be created.  This includes jamming on natural blocks like stone and dirt.  Leaves and logs are given exception so trees can grow closely together.  Right next to each other in fact.
-</p>
-<p>
+
 Okay, so now we have a basic understanding of how Minecraft generates trees.
-</p>
-</div>
 
 
-<div class="content">
-<h1>How will we do it with Dynamic Trees?</h1>
+# How will we do it with Dynamic Trees?
 
-<h2>The nature of Dynamic Trees</h2>
-<p>
+## The nature of Dynamic Trees
+
 Dynamic Trees are composed of branch blocks that form a branching network.  The Rooty Dirt block is tick sensitive and will send a growth signal through the network when ticked.  The signal traverses the blocks from the base trunk(also a branch) directly above the Rooty Dirt selecting a single path at branch intersections along the way until it reaches an end branch.  When the end branch is reached it will attempt to lengthen the path by one block in a direction decided by the algorithm appropriate for the tree species.  If the lengthening is successful the signal will make a return journey back to the Rooty Dirt block and will thicken the branches along the way.  The amount of thickening is also determined by the species.  Branch intersections are calculated as the Square root of the sums of the cross sectional area of all of the combining branches that are not facing the direction of the Rooty Dirt block in the network.  It is important that the tree network follow a few general rules:
-<ul>
-<li>Each tree is it's own branch network</li>
-<li>There must be one and only one Rooty Dirt block per tree network</li>
-<li>Signals originate from the root node(Rooty Dirt Block) and nowhere else</li>
-<li>Tree branch blocks must be connected in order for signals to propogate</li>
-<li>Two or more tree networks must not be connected to each other</li>
-</ul>
+
+* Each tree is it's own branch network
+* There must be one and only one Rooty Dirt block per tree network
+* Signals originate from the root node(Rooty Dirt Block) and nowhere else
+* Tree branch blocks must be connected in order for signals to propogate
+* Two or more tree networks must not be connected to each other
+
 When a Dynamic Tree is lengthening a path to grow the tree it can detect the presence of an adjacent existing branch block and fail accordingly.  Only in creative mode can looped paths and multiple root nodes be created as the branch blocks are not obtainable in survival.  This prevents the creation of an invalid network while the tree is left grow on it's own.  This works great for growing a tree from scratch but what about generating a fully grown dynamic tree during the WorldGen process?
-</p>
 
-<h2>Why Minecraftian methods won't work.</h2>
+## Why Minecraftian methods won't work.
 
-<h3>The problem</h3>
-<p>
+### The problem
+
 If we used the tree generation tactic employed by Minecraft worldgen then we quickly run into a big problems.  The first and most obvious problem is that Dynamic trees are much larger than Vanilla trees.  Inspecting the build volume for the placement of a potential tree will turn up many hits for tree jamming blocks making suitable locations rare.  Plus a larger volume means more wasted processing trying to inspect all of the blocks for jammers.  Placing the trees in a 4x4 cell(like Vanilla) will quicky lead to intersecting dynamic trees and colliding branch networks which violate the network rules.  Violating the network rules make nonfunctional or unconvincing looking tree structures.  Let's avoid that somehow.
-</p>
-<p>
+
 We have three problems that need to be addressed for the placement of new trees:
-<ul>
-<li>How to do this without inspecting the entire placement volume for jammer blocks(CPU intensive)</li>
-<li>How to place our tree models into the world without running into other trees and causing a network collision.</li>
-<li>How the location and shape of new trees are decided to make the environment look natural</li>
-</ul>
-<p/>
 
-<h3>How not to solve it</h3>
-<p>
+* How to do this without inspecting the entire placement volume for jammer blocks(CPU intensive)
+* How to place our tree models into the world without running into other trees and causing a network collision
+* How the location and shape of new trees are decided to make the environment look natural
+
+#### How not to solve it
+
 One solution that could produce the best looking results is also the most impractical.  One could simply program the decorator to plant dynamic saplings like a player would plant a seed and then "age" the chunk by pulsing the grow signal on all of the rooty dirt blocks in the stage a number of times or until they all run out of soil fertility.  The Vanilla method of a 4x4 grid of 4x4 block tree <span class="idea cell">cells</span> would work just fine for this approach.  The networks are created naturally and since the branch growth logic is constantly inpecting neighboring blocks for collisions everything will grow perfectly and look great.  So what's the problem?  Chunk generation performance is completely destroyed.  Individual chunks could take up to a full minute to decorate.  This is obviously unacceptable if we want to actually play the game.  We could plant the saplings and then move on.. not growing the network at all.  This would be very fast.  But there would be no forests unless you waited around for days for them to grow.  Not fun.  It would seem that if we want WorldGen to actually function we would have to make pregrown tree models and load them from a file on startup.  Fine, it's doable.  But the placement problem still exists.
-</p>
 
-<h2>Making it work</h2>
+## Making it work
 
-<h3>Solve the jamming with a smart model</h3>
-<p>
+### Solve the jamming with a smart model
+
 Let's solve the jammer inspection problem first. If we code the model as a series of runs, turns and divergent forks then we can draw the model from the root node and trace out each branch until it hits a non-air block.  When a non-air block is jamming the path then backtrack to the latest divergent point in the network and continue with the rest of the model.  If this method is used then we can draw partial models and not worry about inspecting the entire axis aligned bounding volume.  It also gives us a chance to terminate early on a bad path, which can improve performance and appearance.  Once the network is created a signal can be sent to "inflate" the tree.  The inflate signal can traverse the branches and calculate their proper thickness. When the signal reaches an end run of a branch it can create leaf clusters around it with a 3d "stamp" of what a cluster of leaves looks like for that particular tree.  We can also keep track of where the leaves and branches are created and "age" them with a few artificial ticks to make sure that doomed blocks(such as leaves without adequate light) are destroyed before they are loaded.  This works well enough and there's room for optimization.  Plus if the model can be encoded as a string we could have a portable method for storing, sharing, and creating tree shapes.
-</p>
-<h3>Solve the network collision issue by defining boundries</h3>
-<p>
+
+### Solve the network collision issue by defining boundries
+
 Now let's solve the network collision problem.  Using the branch model mentioned above is less useful since we would have to check every single block surrounding each new block for other branches.  Again this is a performance issue. Fortunately it makes no sense to have tree networks close together as they would smother each other and wouldn't have grown in that way anyway. So all we need to do is make sure that each model has a boundry that can't be crossed by the boundry of another tree network.  Since the physical structure of a tree can be approximated with a cylinder(circle on a 2d map) we'll just use a circle as a boundary.  Checking if 2 circles intersect is mathmatically trivial.  We will store a circular boundary in memory for any tree that is built and test it with the boundary of a potential tree.  If the boundries intersect then we won't create the new tree and thus no collision will be created.  The boundries will be stored with the pregrown tree model and will be sized to fit it's branches(ignoring the leaves) with a +1 block buffer ring.  The center of the circle will be the rooty dirt block.  We can store the boundary circles in the NBT data of the chunk. So if an adjacent chunk is created at a later time it won't attempt to create a tree too close to an existing one.  Implementing a system like this would make it impossible to introduce colliding networks.  That's good!
-</p>
-<h3>Decide tree locations with a stipling algorithm</h3>
-<p>
+
+### Decide tree locations with a stipling algorithm
+
 One more problem to solve and it's a huge one.  How do we know where to put the tree to begin with?  The Vanilla 4x4 grid method doesn't help us because the cells are too small and our trees have varying sizes.  We could simply scatter shot the stage with random points checking for boundary intersections with existing trees and creating a tree where no such intersection exists.  We could do this and terminate after a decided upon number of failures(<a href="https://bl.ocks.org/mbostock/dbb02448b0f93e4c82c3">Example</a>).  We could even test several scenarios for the placements to see which one maximizes the amount of trees that could be placed.  This could work but there's more efficient ways to find locations without constantly throwing darts to see which ones stick.  What we want is to maximize the scenery by packing the trees closely together at their boundries.  We also want to take into account the varying boundary sizes for each prospective model so we can make denser forests with trees of varying sizes.  In addition to all of that we want to select tree sizes that are smaller(tall and narrow) for dense forests and bigger(short and wide) in open areas.  In other words we need to pack circles, and pack them tightly.
-</p>
-<p>
+
 Then hidden concept of what we are trying to achieve has been largely solved by image dithering algorithms.  If the optimal placement for a black pixel in a sea of white pixels can be determined from a greyscale image in such a way that the result is still recognizable as the original picture then the degree to which it matches the original is representative of the quality of the dithering algorithm.  A quality dithering algorithm will space black pixels uniformely on a canvas in a way that prevents patterns from emerging and pixels from touching if possible.  There are several algorithms in the wild but the one that is most relevant to our needs is called <a href="https://pdfs.semanticscholar.org/ee1a/54f4e0d1e2b7f67db3e13544568fd820a99a.pdf">Adaptive Incremental Stippling</a>.  This algorithm uses circular boundaries to determine pixel placement.  Circles are not permitted to intersect.  Darker areas from the source image will create circles with smaller radii so they can pack closer together.  Light areas select larger boundried circles that force other black pixels farther away.  New circle locations are created tangentially to an existing circle.  If two tangential circles already exist then the circle is created tangentially to both. If no circles exist then a "seed" circle location is chosen at random. The process continues until there is no room left for any additional circles.  Several optimization are employed to speed up the process and help determine the next circle location.  One of which is that each circle has a mask on it's circumference that determines where a neighboring circle is already occluding.  When a new circle is joined to a neighbor they are mutually masked off from each other.  When all of the circles have no more room on it's boundary for a new circle then the algorithm is finished.  This sounds exactly like what we need.  There's plenty of information on Adaptive Incremental Stippling on the web as well as numerous javascript demos to view if you need more information.
-</p>
-<p>
+
 We will be using Adaptive Incremental Stippling(AIS) using the PoissonDisk Distribution but we will be simplifying it and modifying it for our needs.  We can use AIS to determine the placement of new trees(pixels) and boundaries(circles) for them.  The radius of each tree boundary can be derived from a sample on a 2d perlin noise map on the x and z axis.  Just like perlin noise can be used to represent terrain height at a location we will use it to represent forest density.  The density will be modulated by the biome.theBiomeDecorator.treesPerChunk value from the Minecraft biome.  This will allow for more trees in forests and fewer on plains.
-</p>
-<p>
+
 We will use preconstructed blocky circles that are appropriate for Minecraft's blocky environment.  We will need to store the circles in their respective chunks in case chunk generation needs to continue from where we left off.  We need only store the chunk circles in some kind of list and store that list in a chunk coordinate keyed hashmap. The NBT data of the chunk can be used to store the circle data on disk when the chunk is saved or loaded.  Circle data is simple and can be described with 3 terms: x axis, z axis, and radius.  We should make the minumum boundary radius 2 since anything smaller won't hold any structure that would look like a tree anyway.  We don't need very large circles either.  In fact if we keep the radius 8 or smaller we can prevent the tree from flowing over outside of the arena because the boundries will always be in the arena, no matter where the tree center is in the stage.
-</p>
 
-<div class="round"><table>
-<thead><th>Safe Boundaries</th></thead>
-<tr><td><img src="overflow.svg"/><br/></td></tr>
-</table></div>
-<br/>
-<i>The largest circle placed at the furthest extent in the stage can not flow outside of the arena and is thus safe.  This is true for all 4 corners and the edges.</i>
 
-<p>
+Safe Boundaries
+
+<img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/vanilla.svg?overflow=true">
+
+_The largest circle placed at the furthest extent in the stage can not flow outside of the arena and is thus safe.  This is true for all 4 corners and the edges._
+
 Since we are dealing with blocky circles we will need to find a way to make these circles pack tightly with the most amount of edge contact and try to minimize no contact or corner contact when possible.  A lookup table can be precalculated and employed for all of the angle cases between 2 circles of predicted integer radii and positions.  The lookup table I created for all circles radius 2-8 can be found <a href="circledata.html">here</a>. We can also use a 32bit mask to represent the border mask with 11.25 degrees of resolution which should be adaquate for our application.
-</p>
 
+The circles
+<img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/circles.svg?overflow=true">
 
-<div class="round"><table>
-<thead><th>The circles</th></thead>
-<tr><td style="height:88px"><img src="circles.svg"></td></tr>
-</table></div>
-
-<br/>
-<i>The chosen set of circles and their blocky boundaries. The approximate diameter of each block circle is R*2+1</i><br/>
-<br/>
-<br/>
+<i>The chosen set of circles and their blocky boundaries. The approximate diameter of each block circle is R*2+1</i>
 
 <div class="round">
 <table>
