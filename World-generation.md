@@ -1,8 +1,8 @@
 <div class="content">
 
-#How does minecraft do it?
+# How does minecraft do it?
 
-##World Gen Overview
+## World Gen Overview
 
 <h3>Chunks</h3>
 <a href="http://minecraft.wikia.com/wiki/Chunk"><img src="chunk.png" style="float:right" title="An example of a chunk.  http://minecraft.wikia.com/wiki/Chunk"/></a>
