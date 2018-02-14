@@ -130,17 +130,15 @@ Chunk.PopulateChunk():
 <span class="idea active">U</span>: Undecorated chunk that will be decorated if the chunks marked <span class="idea arena">E</span> exist.
 Notes: The center chunk was just created and is guaranteed to exist.  Whether the existing chunks are decorated or not is of no consequence.
 
-<p>
-For each of these 4 steps the function <code>ChunkProviderServer.populate(...)</code> will run on the <span class="idea active">U</span> chunks to fill the chunk with ore, trees, etc if the chunk hasn't already been populated.
-</p>
-<p>
-So what about trees intersecting with each other?  Surely if minecraft is randomly placing trees in the stage then some of them would be built too close together or even in the same place.  Why have we not seen this in the world?  Minecraft cheats to achieve this.  What Minecraft is actually doing is creating a 4x4 grid of tree <span class="idea cell">cells</span> in the <span class="idea stage">stage</span> zone. Each of these cells are 4x4 Minecraft blocks in size for a total of 16 <span class="idea cell">cells</span> per <span class="idea stage">stage</span> zone.
-</p>
 
-<div class="round"><table>
-<thead><th>Chunk Tree Cells</th></thead>
-<tr><td><img src="cells.svg"/></td></tr>
-</table></div>
+For each of these 4 steps the function <code>ChunkProviderServer.populate(...)</code> will run on the <span class="idea active">U</span> chunks to fill the chunk with ore, trees, etc if the chunk hasn't already been populated.
+
+
+So what about trees intersecting with each other?  Surely if minecraft is randomly placing trees in the stage then some of them would be built too close together or even in the same place.  Why have we not seen this in the world?  Minecraft cheats to achieve this.  What Minecraft is actually doing is creating a 4x4 grid of tree <span class="idea cell">cells</span> in the <span class="idea stage">stage</span> zone. Each of these cells are 4x4 Minecraft blocks in size for a total of 16 <span class="idea cell">cells</span> per <span class="idea stage">stage</span> zone.
+
+Chunk Tree Cells
+
+<img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/cells.svg?sanitize=true">
 
 <p>
 The existance and/or type of a single tree in each <span class="idea cell">cell</span> is decided at random depending on the forest density of the biome, the biome type, and the presence of soil at the location.  In order to prevent the look of being created in a grid the position of each tree is "jostled" by adding a random small amount(0-2 blocks) on each x and z axis. This amount is not large enough to push it into a neighboring 4x4 tree <span class="idea cell">cell</span>.  Viola! Tree trunks can't touch each other.  An artifact of this algorithm is that rows 4,8,12, and 16 in every chunk on the x and z axis never generate trees but it's not that noticable.
