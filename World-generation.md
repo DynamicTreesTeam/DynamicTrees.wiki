@@ -44,35 +44,32 @@ Each biome type in Minecraft(Desert, Jungle, etc.) has it's own BiomeGenerator c
 The `BiomeGenBase::decorate` member function will decorate the chunk in the specific style of that Biome.  It achieves this by using the `theBiomeDecorator` member object of class type `BiomeDecorator` and calling its `BiomeDecorator::decorateChunk(...)` member function which sets up the decorator on a specific chunk.  This decorator object is customized by the BiomeGenerator for it's specific style and needs.  
 For instance, the `BiomeGenForest` class sets up the decorator to always create trees if the field is 3(roofed forest).
 The decorator object is responsible for all generated content.  The heart of the decorator is the `BiomeDecorator::genDecorations(...)` member function.  Here nearly all of the Minecraft content you see is created step by step in this order:
-<ul>
-	<li>ORES (via <code>BiomeDecorator::generateOres(...)</code>)
-		<ul>
-			<li>DIRT</li>
-			<li>GRAVEL</li>
-			<li>COAL</li>
-			<li>IRON</li>
-			<li>GOLD</li>
-			<li>REDSTONE</li>
-			<li>DIAMOND</li>
-			<li>LAPIS</li>
-			<li>Modded Ores(via <code>OreGenEvent.Post(...)</code>)</li>
-		</ul>
-	</li>
-	<li>SAND</li>
-	<li>CLAY</li>
-	<li>SAND_PASS2</li>
-	<li>TREE <i>This is important for us!</i></li>
-	<li>BIG_SHROOM</li>
-	<li>FLOWERS</li>
-	<li>GRASS</li>
-	<li>DEAD_BUSH</li>
-	<li>LILYPAD</li>
-	<li>SHROOM</li>
-	<li>REED</li>
-	<li>PUMPKIN</li>
-	<li>CACTUS</li>
-	<li title="Why is this here and also in the populate function?">LAKE</li>
-</ul>
+
+* ORES (via `BiomeDecorator::generateOres(...)`)
+	* DIRT
+	* GRAVEL
+	* COAL
+	* IRON
+	* GOLD
+	* REDSTONE
+	* DIAMOND
+	* LAPIS
+	* Modded Ores(via `OreGenEvent.Post(...)`)
+* SAND
+* CLAY
+* SAND_PASS2
+* TREE <i>This is important for us!</i>
+* BIG_SHROOM
+* FLOWERS
+* GRASS
+* DEAD_BUSH
+* LILYPAD
+* SHROOM
+* REED
+* PUMPKIN
+* CACTUS
+* LAKE (Why is this here and also in the populate function?)
+
 Each one of these can be interrupted or overridden by mods.  If you are interested in changing how trees are created then the TREE decorate event should targeted.
 A decorate event can be captured with an event handler like so:
 </p>
