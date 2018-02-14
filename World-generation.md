@@ -225,8 +225,10 @@ The circles
 <i>The chosen set of circles and their blocky boundaries. The approximate diameter of each block circle is R*2+1</i>
 
 2nd Circle Algorithm
+
 Graphic | Explanation
 ------- | -----------
+A | B
 <img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/2-1.svg?sanitize=true"> | test
 
 
