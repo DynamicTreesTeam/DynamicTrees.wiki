@@ -122,14 +122,14 @@ All of the chunks that make up the arena must exist before a stage can be create
 <code>Chunk::PopulateChunk()</code> checks the entire <span class="idea lot">lot</span> in 4 steps. At each step it checks for the existance of neighboring chunks that can make up an <span class="idea arena">arena</span> and potentially decorates the <span class="idea stage">stages</span> of up to 4 chunks if those neighbors exist.<br/>
 <br/>
 
-<div class="round"><table>
-<thead><th>Chunk.PopulateChunk()</th></thead>
-<tr><td><img src="chunks.svg"/><br/></td></tr>
-</table></div><br/>
+Chunk.PopulateChunk():
+
+<img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/chunks.svg?sanitize=true">
+
 <span class="idea arena">E</span>: Chunk that will be tested for existence<br/>
-<span class="idea active">U</span>: Undecorated chunk that will be decorated if the chunks marked <span class="idea arena">E</span> exist.<br/>
+<span class="idea active">U</span>: Undecorated chunk that will be decorated if the chunks marked <span class="idea arena">E</span> exist.
 Notes: The center chunk was just created and is guaranteed to exist.  Whether the existing chunks are decorated or not is of no consequence.
-</p>
+
 <p>
 For each of these 4 steps the function <code>ChunkProviderServer.populate(...)</code> will run on the <span class="idea active">U</span> chunks to fill the chunk with ore, trees, etc if the chunk hasn't already been populated.
 </p>
