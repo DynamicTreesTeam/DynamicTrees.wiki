@@ -143,15 +143,14 @@ Chunk Tree Cells
 The existance and/or type of a single tree in each <span class="idea cell">cell</span> is decided at random depending on the forest density of the biome, the biome type, and the presence of soil at the location.  In order to prevent the look of being created in a grid the position of each tree is "jostled" by adding a random small amount(0-2 blocks) on each x and z axis. This amount is not large enough to push it into a neighboring 4x4 tree <span class="idea cell">cell</span>.  Viola! Tree trunks can't touch each other.  An artifact of this algorithm is that rows 4,8,12, and 16 in every chunk on the x and z axis never generate trees but it's not that noticable.
 
 <img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/vanilla.svg?sanitize=true">
-_Vanilla Tree World Generation_
 
-<ol>
-<li>The cells of the stage are populated in this order</li>
-<li>The potential position of trees in each cell</li>
-<li>Some positions are randomly eliminated based on the biome's forest density</li>
-<li>Positions are moved on the x and z axis randomly by 0 to 2. The dotted lines show the allowable range.</li>
-<li>Trees are constructed from logs and leaves if space if available</li>
-</ol>
+Vanilla Tree World Generation
+
+1. The cells of the stage are populated in this order
+1. The potential position of trees in each cell
+1. Some positions are randomly eliminated based on the biome's forest density
+1. Positions are moved on the x and z axis randomly by 0 to 2. The dotted lines show the allowable range.
+1. Trees are constructed from logs and leaves if space if available
 
 <p>
 <i>If  you play with the mod Pam's Harvestcraft you'll see what happens when a tree is placed into the world after vanilla tree generation has occured.  Harvestcraft trees can spawn directly next to an existing tree or even write over it completely because of the difficulty in detecting existing trees.  The modder obviously decided that it's not worth the difficulty of detecting existing trees and just leave it to chance.</i> 
