@@ -23,31 +23,27 @@ There are numerous points in the WorldGen process that generate events for mods 
 
 All of the work to do the actual decoration in a single chunk lies in `ChunkProviderGenerate.populate(...)` function.
 
-<br/>
-<code>PopulateChunkEvent.Pre(...)</code> event is generated for mods.
-<br/>
-Generate Structures(if any):
-<ul>
-<li>MapGenStronghold.generateStructuresInChunk(...);</li>
-<li>MapGenVillage.generateStructuresInChunk(...);</li>
-<li>MapGenMineshaft.generateStructuresInChunk(...);</li>
-<li>MapGenScatteredFeature.generateStructuresInChunk(...);</li>
-</ul>
-<br/>
-Generate Natural Features:
-<ul>
-<li>LAKE - WorldGenLakes(Blocks.water)).generate(...) //Only if biomegenbase is not a type of desert</li>
-<li>LAVA - WorldGenLakes(Blocks.lava)).generate(...)</li>
-<li>DUNGEON - WorldGenDungeons()).generate(...)</li>
-</ul>
-</p>
+`PopulateChunkEvent.Pre(...)` event is generated for mods.
 
-<h3>Biome decorations</h3>
-<p>
-Each biome type in minecraft(Desert, Jungle, etc.) has it's own BiomeGenerator class derived from the class <code>BiomeGenBase</code>. It determines how the biome will be generated and contains the mob spawning list. The biome type is determined by minecraft from the coordinates of the chunk:</br><code>BiomeGenBase biomegenbase = this.worldObj.getBiomeGenForCoords(...)</code>.  How the biome is selected is beyond the scope of this document.<br/>
-The <code>BiomeGenBase::decorate</code> member function will decorate the chunk in the specific style of that Biome.  It achieves this by using the <code>theBiomeDecorator</code> member object of class type <code>BiomeDecorator</code> and calling its <code>BiomeDecorator::decorateChunk(...)</code> member function which sets up the decorator on a specific chunk.  This decorator object is customized by the BiomeGenerator for it's specific style and needs.  
-For instance, the </code>BiomeGenForest</code> class sets up the decorator to always create trees if the field is 3(roofed forest).</p>
-<p>The decorator object is responsible for all generated content.  The heart of the decorator is the <code>BiomeDecorator::genDecorations(...)</code> member function.  Here nearly all of the minecraft content you see is created step by step in this order:</p>
+Generate Structures(if any):
+* `MapGenStronghold.generateStructuresInChunk(...);`
+* `MapGenVillage.generateStructuresInChunk(...);`
+* `MapGenMineshaft.generateStructuresInChunk(...);`
+* `MapGenScatteredFeature.generateStructuresInChunk(...);`
+
+Generate Natural Features:
+* LAKE - `WorldGenLakes(Blocks.water)).generate(...)` //Only if biomegenbase is not a type of desert
+* LAVA - `WorldGenLakes(Blocks.lava)).generate(...)`
+* DUNGEON - `WorldGenDungeons()).generate(...)`
+
+
+### Biome decorations
+
+Each biome type in Minecraft(Desert, Jungle, etc.) has it's own BiomeGenerator class derived from the class `BiomeGenBase`. It determines how the biome will be generated and contains the mob spawning list. The biome type is determined by Minecraft from the coordinates of the chunk:
+`BiomeGenBase biomegenbase = this.worldObj.getBiomeGenForCoords(...)`.  How the biome is selected is beyond the scope of this document.
+The `BiomeGenBase::decorate` member function will decorate the chunk in the specific style of that Biome.  It achieves this by using the `theBiomeDecorator` member object of class type `BiomeDecorator` and calling its `BiomeDecorator::decorateChunk(...)` member function which sets up the decorator on a specific chunk.  This decorator object is customized by the BiomeGenerator for it's specific style and needs.  
+For instance, the `BiomeGenForest` class sets up the decorator to always create trees if the field is 3(roofed forest).
+The decorator object is responsible for all generated content.  The heart of the decorator is the `BiomeDecorator::genDecorations(...)` member function.  Here nearly all of the Minecraft content you see is created step by step in this order:
 <ul>
 	<li>ORES (via <code>BiomeDecorator::generateOres(...)</code>)
 		<ul>
