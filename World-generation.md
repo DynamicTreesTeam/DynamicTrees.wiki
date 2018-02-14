@@ -224,6 +224,9 @@ The circles
 
 <i>The chosen set of circles and their blocky boundaries. The approximate diameter of each block circle is R*2+1</i>
 
+<img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/2-1.svg?sanitize=true">
+
+
 <div class="round">
 <table>
 <colgroup>
