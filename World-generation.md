@@ -227,7 +227,6 @@ The circles
 2nd Circle Algorithm
 
 Graphic | Explanation
-------- | -----------
 A | B
 <img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/2-1.svg?sanitize=true"> | test
 
