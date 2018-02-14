@@ -227,7 +227,7 @@ The circles
 2nd Circle Algorithm
 
 Graphic | Explanation
---------|------------
+:--------:|------------
 <img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/2-1.svg?sanitize=true"> | Start with an existing unmasked circle that was created in a random location with a radius derived from a 2d perlin noise map at that location.
 
 
