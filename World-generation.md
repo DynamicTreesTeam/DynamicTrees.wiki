@@ -108,6 +108,7 @@ Yet another solution is to simply check that all 8 of the surrounding chunks exi
 The solution that minecraft uses is sort of like the adjacent chunk check previously mentioned with a slight variation to prevent tree collisions.  When Minecraft is about to decorate a chunk it checks for existing chunks to the south(z+1),the east(x+1), and the southeast(x+1,z+1).  If these conditions are met then Minecraft will decorate the chunk and flag it as decorated, if not then the chunk's decorated flag will remain false until it can be decorated at some other time.  Once it has been established that these 3 other chunks exist the tree decorator will offset its 16x16 "build volume" for the trees by +8 blocks on the x and z axis.  In a sort of virtual 16x16 chunk that spans between the centers of all 4 chunks there is a safe zone where trees can be built without running the risk of running into uninitialized chunks provided that the trees are sufficiently small.  This solves the chunk "overflow" problem.
 
 <img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/zones.svg?sanitize=true">
+
 _Chunk Population Zones: active, lot, arena, and stage.  These terms are utter contrivances but should be helpful in describing the layout._
 
 * The <span class="idea active">active</span> zone is the 16x16 chunk being (potentially) decorated at the moment.
