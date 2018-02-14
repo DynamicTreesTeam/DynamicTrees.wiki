@@ -224,13 +224,6 @@ The circles
 
 <i>The chosen set of circles and their blocky boundaries. The approximate diameter of each block circle is R*2+1</i>
 
-2nd Circle Algorithm
-
-Graphic | Explanation
-:--------:|------------
-<img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/2-1.svg?sanitize=true"> | Start with an existing unmasked circle that was created in a random location with a radius derived from a 2d perlin noise map at that location.
-
-
 <div class="round">
 <table>
 <colgroup>
