@@ -12,4 +12,4 @@
 
 <img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/zones.svg?sanitize=true">
 
-[[images/chambers.png]]
+[[images/chambers1.png]]
