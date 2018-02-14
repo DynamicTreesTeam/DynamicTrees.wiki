@@ -6,7 +6,7 @@
 
 <h3>Chunks</h3>
 
-![[chunk](http://minecraft.wikia.com/wiki/Chunk)](images/chunk.png)
+![](images/chunk.png)
 
 <a href="http://minecraft.wikia.com/wiki/Chunk"><img src="chunk.png" style="float:right" title="An example of a chunk.  http://minecraft.wikia.com/wiki/Chunk"/></a>
 
