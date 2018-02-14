@@ -6,9 +6,8 @@
 
 <h3>Chunks</h3>
 
-[![Image](images/chunk.png)](http://minecraft.wikia.com/wiki/Chunk){:style="float: right;margin-right: 7px;margin-top: 7px;"}
 
-<a href="http://minecraft.wikia.com/wiki/Chunk"><img src="chunk.png" style="float:right" title="An example of a chunk.  http://minecraft.wikia.com/wiki/Chunk"/></a>
+<a href="http://minecraft.wikia.com/wiki/Chunk"><img src="images/chunk.png" style="float:right" title="An example of a chunk.  http://minecraft.wikia.com/wiki/Chunk"/></a>
 
 <p>
 A <a href="http://minecraft.wikia.com/wiki/Chunk">Minecraft Chunk</a> is a data structure that holds blocks and allows Minecraft to deal with large amounts of blocks as a unit. A chunk is 16x16x128 blocks in size. Minecraft chunks are created on demand by the server.  This usually is the result of the player approaching the chunk coordinates. A chunk is generated, filled with terrain, then populated(decorated) in various stages. When the chunk is no longer needed(player left area, chunk loader disabled, etc) then the chunk data will be written to disk and the memory it occupied is freed. When the chunk is approached again Minecraft will check if it exists on disk first and load it instead of recreating it via the generation process.
