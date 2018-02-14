@@ -213,14 +213,14 @@ We will use preconstructed blocky circles that are appropriate for Minecraft's b
 
 Safe Boundaries
 
-<img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/vanilla.svg?overflow=true">
+<img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/overflow.svg?sanitize=true">
 
 _The largest circle placed at the furthest extent in the stage can not flow outside of the arena and is thus safe.  This is true for all 4 corners and the edges._
 
 Since we are dealing with blocky circles we will need to find a way to make these circles pack tightly with the most amount of edge contact and try to minimize no contact or corner contact when possible.  A lookup table can be precalculated and employed for all of the angle cases between 2 circles of predicted integer radii and positions.  The lookup table I created for all circles radius 2-8 can be found <a href="circledata.html">here</a>. We can also use a 32bit mask to represent the border mask with 11.25 degrees of resolution which should be adaquate for our application.
 
 The circles
-<img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/circles.svg?overflow=true">
+<img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/circles.svg?sanitize=true">
 
 <i>The chosen set of circles and their blocky boundaries. The approximate diameter of each block circle is R*2+1</i>
 
