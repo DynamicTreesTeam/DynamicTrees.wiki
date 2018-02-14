@@ -58,7 +58,7 @@ The decorator object is responsible for all generated content.  The heart of the
 * SAND
 * CLAY
 * SAND_PASS2
-* TREE <i>This is important for us!</i>
+* TREE __This is important for us!
 * BIG_SHROOM
 * FLOWERS
 * GRASS
