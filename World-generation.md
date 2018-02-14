@@ -2,7 +2,7 @@
 
 # How does minecraft do it?
 
-## World Gen Overview
+## Vanilla World Gen Overview
 
 ### Chunks
 
@@ -11,19 +11,17 @@
 A [Minecraft Chunk](http://minecraft.wikia.com/wiki/Chunk) is a data structure that holds blocks and allows Minecraft to deal with large amounts of blocks as a unit. A chunk is 16x16x128 blocks in size. Minecraft chunks are created on demand by the server.  This usually is the result of the player approaching the chunk coordinates. A chunk is generated, filled with terrain, then populated(decorated) in various stages. When the chunk is no longer needed(player left area, chunk loader disabled, etc) then the chunk data will be written to disk and the memory it occupied is freed. When the chunk is approached again Minecraft will check if it exists on disk first and load it instead of recreating it via the generation process.
 
 
-<p>
-When Minecraft needs a chunk it requests it from the <code>ChunkProviderGenerate.provideChunk(...)</code> function.  If the chunk hasn't been created then <code>ChunkProviderServer.OriginalLoadChunk(...)</code> will create a new chunk and populate it with stone according to the height map and/or terrain build rules for the chunk.  Next <code>Chunk::PopulateChunk()</code> checks the chunk layout and populates(adds decorations) if conditions are right.  Next the function <code>ChunkProviderServer.populate(...)</code> will run to fill the chunk with ore, trees, etc if the chunk hasn't already been populated.
-Finally, once <code>ChunkProviderServer.populate(...)</code> has completed decoration the function <code>GameRegistry.generateWorld(...)</code> will run for mods wishing to capture the event.
-</p>
-<p>
+When Minecraft needs a chunk it requests it from the <code>ChunkProviderGenerate.provideChunk(...)</code> function.  If the chunk hasn't been created then <code>ChunkProviderServer.OriginalLoadChunk(...)</code> will create a new chunk and populate it with stone according to the height map and/or terrain build rules for the chunk.  Next `Chunk::PopulateChunk()` checks the chunk layout and populates(adds decorations) if conditions are right.  Next the function `ChunkProviderServer.populate(...)` will run to fill the chunk with ore, trees, etc if the chunk hasn't already been populated.
+Finally, once `ChunkProviderServer.populate(...)` has completed decoration the function `GameRegistry.generateWorld(...)` will run for mods wishing to capture the event.
+
 There are numerous points in the WorldGen process that generate events for mods that can be exploited to do basically anything.  It is not necessary to go over all of them here.
-</p>
 
-<h2>Chunk Decoration</h2>
 
-<h3>Basic Decorations</h3>
-<p>
-All of the work to do the actual decoration in a single chunk lies in <code>ChunkProviderGenerate.populate(...)</code> function.</br>
+## Chunk Decoration
+
+### Basic Decorations
+
+All of the work to do the actual decoration in a single chunk lies in `ChunkProviderGenerate.populate(...)` function.
 
 <br/>
 <code>PopulateChunkEvent.Pre(...)</code> event is generated for mods.
