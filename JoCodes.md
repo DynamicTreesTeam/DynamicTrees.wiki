@@ -60,11 +60,8 @@ These JoCodes are the strings we store in the database to be selected and drawn 
 All we should need to do to produce the models is create approximated cylindrical growing chambers with opaque block walls in the game and let the trees grow.  Once the tree has depleted the fertility of the root node the model code can be derived from the tree shape and stored in a look up table along with the radius of the grow chamber for later use by world generation.  This process can be automated through a block I've created in the mod for creative mode only called the "dendrocoil".  This block is usable with computercraft to script advanced features like rapidly growing trees, pulling JoCodes, planting saplings, etc.  This has a huge advantage over hand creating the models and their codes.
 </p>
 
-<div class="round"><table>
-<thead><th>Denrocoil</th></thead>
-<tr><td><img src="dendrocoil.png"/></td></tr>
-<tr><td><img src="dendrocoil-network.png"/></td></tr>
-</table></div>
+[[images/dendrocoil.png]]
+[[images/dendrocoil-network.png]]
 <br/>
 <i>The creative only dendrocoil block for automated tree manipulation.</i><br/>
 <br/>
