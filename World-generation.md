@@ -315,7 +315,9 @@ If we take a page from Minecraft's playbook and make a 4x4 grid of <span class="
 
 <div class="round"><table>
 <thead><th>Cells</th></thead>
-<tr><td><img src="numcells.svg"/></td></tr>
+<tr><td>
+<img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/numcells.svg?sanitize=true">
+</td></tr>
 </table></div>
 <br/>
 <i>An array of 16 bytes to define the circle layout for a <span class="idea stage">stage</span></i><br/>
@@ -323,7 +325,9 @@ If we take a page from Minecraft's playbook and make a 4x4 grid of <span class="
 
 <div class="round"><table>
 <thead><th>Cell Encoding</th></thead>
-<tr><td><img src="cellencoding.svg"/></td></tr>
+<tr><td>
+<img src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/cellencoding.svg?sanitize=true">
+</td></tr>
 </table></div>
 <br/>
 
