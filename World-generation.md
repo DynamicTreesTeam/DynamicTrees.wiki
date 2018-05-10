@@ -226,13 +226,7 @@ The circles
 
 <div class="round">
 <table>
-<colgroup>
-       <col span="1" style="width: 128px;">
-       <col span="1" style="width: 320px;">
-       <col span="1" style="width: 128px;">
-       <col span="1" style="width: 320px;">
-</colgroup>
-<thead><th colspan="2" >2nd Circle Algorithm</th><th colspan="2">3rd Circle Algorithm</th></thead>
+<thead><th>2nd Circle Algorithm</th><th>3rd Circle Algorithm</th></thead>
 
 <tr>
 <td>
