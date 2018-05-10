@@ -1,5 +1,3 @@
-<div class="content">
-
 # How does minecraft do it?
 
 ## Vanilla World Gen Overview
@@ -367,15 +365,7 @@ Notice that circles are generated everywhere, even over the ocean.
 
 </p>
 
-<div><table>
-<tr><td><img src="result1.png"/>
-</td></tr>
-<tr><td><img src="result2.png"/>
-</td></tr>
-<tr><td><img src="result3.png"/>
-</td></tr>
-<tr><td><img src="result4.png"/>
-</td></tr>
-</table></div>
-
-</div>
+[[images/result1.png]]
+[[images/result2.png]]
+[[images/result3.png]]
+[[images/result4.png]]
