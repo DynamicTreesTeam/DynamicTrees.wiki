@@ -360,7 +360,7 @@ With these additions the circle generation algorithm is adapted to life in a chu
 <h2>The result</h2>
 
 <p>
-I've used wool blocks to mark the circle locations for demonstration purposes.  The algorithm keeps up faily well while walking through the world.
+I've used wool blocks to mark the circle locations for demonstration purposes.  The algorithm keeps up fairly well while walking through the world.
 Notice that circles are generated everywhere, even over the ocean.
 
 </p>
