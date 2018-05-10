@@ -71,13 +71,8 @@ I created a set of 7 growing chambers in creative mode, one for each radius size
 My goal was to have 16 variations for each radius of each tree species for worldgen.
 </p>
 
-<div class="round"><table>
-<thead><th>Growing Chambers</th></thead>
-<tr><td>
-<a href="chambers1.png"><img src="chambers1thumb.png"/></a>
-<a href="chambers2.png"><img src="chambers2thumb.png"/></a>
-</td></tr>
-</table></div>
+[[images/chambers1.png]]
+[[images/chambers2.png]]
 <br/>
 <i>My solution for automating tree growth.</i><br/>
 <br/>
