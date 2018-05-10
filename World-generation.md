@@ -238,7 +238,7 @@ The circles
 <td>
 <img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/2-1.svg?sanitize=true">
 </td><td>Start with an existing unmasked circle that was created in a random location with a radius derived from a 2d perlin noise map at that location.</td>
-<td><img src="3-1.svg"></td><td>A partially masked circle is selected at random from the selection of existing circles.  Here the R8 circle is selected as master and the R6 circle is ignored for the moment.</td>
+<td><img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/3-1.svg?sanitize=true"></td><td>A partially masked circle is selected at random from the selection of existing circles.  Here the R8 circle is selected as master and the R6 circle is ignored for the moment.</td>
 </tr>
 
 <tr>
