@@ -230,81 +230,77 @@ The circles
 
 <tr>
 <td>
-<img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/2-1.svg?sanitize=true">
+<img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/2-1.svg?sanitize=true"><br/>
 Start with an existing unmasked circle that was created in a random location with a radius derived from a 2d perlin noise map at that location.</td>
 <td>
-<img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/3-1.svg?sanitize=true">
+<img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/3-1.svg?sanitize=true"><br/>
 A partially masked circle is selected at random from the selection of existing circles.  Here the R8 circle is selected as master and the R6 circle is ignored for the moment.</td>
 </tr>
 
 <tr>
 <td>
-<img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/2-2.svg?sanitize=true">
+<img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/2-2.svg?sanitize=true"><br/>
 A random angle is selected and is rounded to the nearest angle used in the fast lookup table.</td>
 <td>
-<img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/3-2.svg?sanitize=true">
+<img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/3-2.svg?sanitize=true"><br/>
 The master circle's arc mask is inspected for a transition from high to low bit. Where this transition occurs is rounded to the nearest angle used in the fast lookup table.</td>
 </tr>
-
-</table>
-
-<table>
 
 <tr>
 <td>
 <img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/2-3.svg?sanitize=true">
-</td><td>A Perlin density function is read for the relative coordinates at [sin(&#952;)*1.5r<sub>8</sub>,cos(&#952;)*1.5r<sub>8</sub>] to determine the radius of the new circle.  In the case shown the radius is 6.</td>
+<br/>A Perlin density function is read for the relative coordinates at [sin(&#952;)*1.5r<sub>8</sub>,cos(&#952;)*1.5r<sub>8</sub>] to determine the radius of the new circle.  In the case shown the radius is 6.</td>
 <td>
 <img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/3-3.svg?sanitize=true">
-</td><td>A Perlin density function is read for the relative coordinates at [sin(&#952;)*1.5r<sub>8</sub>,cos(&#952;)*1.5r<sub>8</sub>] to determine the radius of the new circle. In the case shown the radius is 5.</td>
+<br/>A Perlin density function is read for the relative coordinates at [sin(&#952;)*1.5r<sub>8</sub>,cos(&#952;)*1.5r<sub>8</sub>] to determine the radius of the new circle. In the case shown the radius is 5.</td>
 </tr>
 
 <tr>
 <td>
 <img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/2-4.svg?sanitize=true">
-</td><td>A fast lookup table is used to find best x,y fit for the angle and the radii of the 2 circles. In this case we will choose the closest angle from the table that maximizes edge contact of the blocks.</td>
+<br/>A fast lookup table is used to find best x,y fit for the angle and the radii of the 2 circles. In this case we will choose the closest angle from the table that maximizes edge contact of the blocks.</td>
 <td>
 <img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/3-4.svg?sanitize=true">
-</td><td>A fast lookup table is used to find best x,y fit for the angle and the radii of the new circle and the master circle.</td>
+<br/>A fast lookup table is used to find best x,y fit for the angle and the radii of the new circle and the master circle.</td>
 </tr>
 
 <tr>
 <td>
 <img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/2-5.svg?sanitize=true">
-</td><td>Tangent angles are calculated mutually between the 2 circles.</td>
+<br/>Tangent angles are calculated mutually between the 2 circles.</td>
 <td>
 <img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/3-5.svg?sanitize=true">
-</td><td>If the new circle is intersecting with any other circles then the one with the greatest overlap is chosen as a slave circle.  In the case shown the R6 becomes the slave circle. The cross product of the positions is used to determine the handedness of the new position.</td>
+<br/>If the new circle is intersecting with any other circles then the one with the greatest overlap is chosen as a slave circle.  In the case shown the R6 becomes the slave circle. The cross product of the positions is used to determine the handedness of the new position.</td>
 </tr>
 
 <tr>
 <td>
 <img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/2-6.svg?sanitize=true">
-</td><td>Arc masks are generated from tangent angles.</td>
+<br/>Arc masks are generated from tangent angles.</td>
 <td>
 <img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/3-6.svg?sanitize=true">
-</td><td>The new circle is optimally repositioned by using the same fast lookup table and cross referencing for the master and slave circles.</td>
+<br/>The new circle is optimally repositioned by using the same fast lookup table and cross referencing for the master and slave circles.</td>
 </tr>
 
 <tr>
-<td></td><td>From this point on the 3rd Circle Algorithm will be employed since we will always have 2 or more circles to work with.</td>
+<td>From this point on the 3rd Circle Algorithm will be employed since we will always have 2 or more circles to work with.</td>
 <td>
 <img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/3-7.svg?sanitize=true">
-</td><td>Tangent angles are calculated mutually between the 3 circles.</td>
+<br/>Tangent angles are calculated mutually between the 3 circles.</td>
 </tr>
 
 <tr>
-<td></td><td></td>
+<td></td>
 <td>
 <img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/3-8.svg?sanitize=true">
-</td><td>Arc masks are generated from tangent angles and the process is complete.</td>
+<br/>Arc masks are generated from tangent angles and the process is complete.</td>
 </tr>
 
 <tr>
-<td></td><td></td>
+<td></td>
 <td>
 <img height="128" width="128" src="https://raw.githubusercontent.com/wiki/ferreusveritas/DynamicTrees/images/3-9.svg?sanitize=true">
-</td><td>However in the case that the new circle in it's adapted position is still overlapping an existing circle then the new circle is deleted but the modified masks on the remaining circles remain intact.</td>
+<br/>However in the case that the new circle in it's adapted position is still overlapping an existing circle then the new circle is deleted but the modified masks on the remaining circles remain intact.</td>
 </tr>
 
 </table>
