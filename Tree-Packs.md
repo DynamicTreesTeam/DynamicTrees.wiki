@@ -1,4 +1,4 @@
-Tree packs are a new feature of Dynamic Trees for 1.16, allowing mod pack developers and the average user to add their own custom trees with just a set of Json files. 
+Tree packs are a new feature of Dynamic Trees for 1.16, allowing mod pack developers and the average user to add their own custom content like trees and species with just a set of Json files, as well as allowing add-on developers to add their content in the same way.
 
 Tree packs work much like Vanilla's resource and data packs, but are both loaded on the initial game launch and reloaded when data packs are (on world load and when the `/reload` command is used). Below is the basis of the file structure:
 
