@@ -1,3 +1,4 @@
+## [Home](https://github.com/ferreusveritas/DynamicTrees/wiki/)
 
 ### 1.12.2
 - [World Generation](https://github.com/ferreusveritas/DynamicTrees/wiki/World-generation)
