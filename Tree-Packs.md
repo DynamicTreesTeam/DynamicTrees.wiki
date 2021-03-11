@@ -12,6 +12,6 @@ trees/
     world_gen/
 ```
 
-A trees folder can be found in the Minecraft directory (subject to change), which is where the user/mod pack developer can create their custom species. For add-on mods the trees folder should be located under their `resources/assets` directory, and it will be loaded automatically.
+A trees folder can be found in the Minecraft directory (subject to change), which is where the user/mod pack developer can create their custom entries. For add-on mods the trees folder should be located under their `resources/assets` directory, and it will be loaded automatically.
 
 For guides on how to add leaves properties, families, etc, refer to the relevant guide on the side-bar.
