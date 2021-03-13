@@ -17,7 +17,7 @@ A trees folder can be found in the Minecraft directory (subject to change), whic
 For guides on how to add leaves properties, families, etc, refer to the relevant guide on the side-bar.
 
 ## Technicals
-The below description is my early attempt at describing a complicated system... Hopefully it's understandable already, but I plan on improving (and extending) it over time.  
+The below description is my early attempt at describing a complicated system... Hopefully it's understandable already, but I plan on improving (and extending) it over time. If you have any questions that aren't answered by the below or are confused by what I'm trying to communicate, please do ask on [Discord](https://discord.com/invite/A4FCBS3).
 
 The tree packs are controlled by an implementation of `IResourceManager`, which holds a `List` of `TreeResourcePack` objects and `ReloadListener` objects. `TreeResourcePack` is an extension of `ResourcePack`, holding the path of the pack of resources and handling collecting all resource locations and namespaces that are a part of the pack, as well as retrieving an `InputStream` from it. The `ReloadListener` is a custom abstract class, handling loading data from files on load/reload. It is mostly based on Vanilla's `ReloadListener`, except it handles data on game setup (the `load` function) too. 
 
