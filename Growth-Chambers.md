@@ -1,5 +1,7 @@
 Growth chambers allow you to automatically generate [JoCodes](https://github.com/ferreusveritas/DynamicTrees/wiki/JoCodes).
 
+Note that this page is for generating codes in `1.16`. View [this](https://pastebin.com/56a4Pa4t) Pastebin for `1.12`.
+
 ## Required Mods
 - [CC: Tweaked [Any]](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked)
 - [Dynamic Trees [>= 0.10.0-Beta7]](https://www.curseforge.com/minecraft/mc-mods/dynamictrees)
