@@ -15,7 +15,7 @@ Then navigate inside the folder and find the thickRings.exe file.
 - For Mac and Linux you will require having python installed and basic understanding of your OS' console. Download the second link then install the required libraries (numpy, cv2, tkinter). You will be then able to run the script through your console using the python3 command.
 
 ## How to use
-To actually generate the thick rings texture, can either just execute the script/.exe and wait for it to open the explorer to locate your thin rings texture, or instead drag the file on top of the file to make it generate them automatically, this also works through a shortcut.
+To actually generate the thick rings texture, can either just execute the script/.exe and wait for it to open the explorer to locate your thin rings texture, or instead drag the texture on top of the file to make it generate them automatically, this also works through a shortcut.
 
 ## Where to place the generated texture
 Once your texture is generated it will appear in the same folder you executed the script in, all that is left to do is to use it in your addon/treepack. This file should *always* be placed in the same folder that its thin counterpart is found.
