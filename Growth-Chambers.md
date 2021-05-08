@@ -1,0 +1,34 @@
+## Required Mods
+- [CC: Tweaked [Any]](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked)
+- [Dynamic Trees [>= 0.10.0-Beta7]](https://www.curseforge.com/minecraft/mc-mods/dynamictrees)
+ 
+## Recommended Mods
+- [Hwyla [Any]](https://www.curseforge.com/minecraft/mc-mods/hwyla)
+ 
+## Change Options
+- Change dynamic trees config file option: `scaleBiomeGrowthRate=1.0`
+ 
+## Create a New World
+- Single Player...
+  - Create New World...
+    - Game Mode: `Creative`
+    - More World Options...
+      - Generate Structures: `OFF`
+      - World Type: `Superflat`
+      - Customize...
+        - Presets...
+          - Redstone Ready
+  	    - Use Preset
+      - Done
+    - Create New World
+
+## Setup 
+- Type `/tp 0 64 0` in chat, and fall to the ground.
+- Type `/setblock 0 ~ 0 computercraft:computer_command[facing=south]` in chat.
+- Get in front of new command computer (the screen looking face), and right click it.
+- Type and run `pastebin run szvTwvZQ` in the computer prompt.
+
+## Basic Use
+- Wait for the chamber to generate and use the buttons on the monitors to set the species. 
+- Press `Start` and wait for the codes to generate (it will take a while to generate all the codes). 
+- Once they are done press the `Push` button to upload them to Pastebin (link in command computer console). 
