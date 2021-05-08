@@ -57,24 +57,18 @@ These JoCodes are the strings we store in the database to be selected and drawn 
 
 <h3>Producing tree codes</h3>
 <p>
-All we should need to do to produce the models is create approximated cylindrical growing chambers with opaque block walls in the game and let the trees grow.  Once the tree has depleted the fertility of the root node the model code can be derived from the tree shape and stored in a look up table along with the radius of the grow chamber for later use by world generation.  This process can be automated through a block I've created in the mod for creative mode only called the "dendrocoil".  This block is usable with computercraft to script advanced features like rapidly growing trees, pulling JoCodes, planting saplings, etc.  This has a huge advantage over hand creating the models and their codes.
+All we should need to do to produce the models is create approximated cylindrical growing chambers with opaque block walls in the game and let the trees grow.  Once the tree has depleted the fertility of the root node the model code can be derived from the tree shape and stored in a look up table along with the radius of the grow chamber for later use by world generation.  This process can be automated with the help of Computer Craft, and the construction of what we have called growth chambers. The process of how to construct these is detailed on [this page](https://github.com/ferreusveritas/DynamicTrees/wiki/Growth-Chambers).
 </p>
 
-[[images/dendrocoil.png]]
-[[images/dendrocoil-network.png]]
-<br/>
-<i>The creative only dendrocoil block for automated tree manipulation.</i><br/>
-<br/>
-
 <p>
-I created a set of 7 growing chambers in creative mode, one for each radius size.  Each chamber features a dendrocoil at it's center and a touch screen activated program for automating growth.  The computercraft program pulses a grow signal to the entire chamber to force it to grow many times faster than normal.  When the program detects that the soil fertility is zero it then reads the tree's JoCode and sends it to my webserver where it is stored in a database.  Once the code is safely stored away the tree is killed and a new one planted with full fertility and the process repeats.
-My goal was to have 16 variations for each radius of each tree species for worldgen.
+I created a set of 7 growing chambers in creative mode, one for each radius size.  Each chamber features a dirt at it's center and a touch screen activated program for automating growth.  The computercraft program pulses a grow signal to the entire chamber to force it to grow many times faster than normal.  When the program detects that the soil fertility is zero it then reads the tree's JoCode and stores it in a file that is later uploaded to pastebin. Once the code is safely stored away the tree is killed and a new one planted with full fertility and the process repeats.
+My goal was to have 20 variations for each radius of each tree species for worldgen.
 </p>
 
 [[images/chambers1.png]]
 [[images/chambers2.png]]
 <br/>
-<i>My solution for automating tree growth.</i><br/>
+<i>My solution for automating tree growth. Note these are the chambers used for 1.7 - 1.12</i><br/>
 <br/>
 
 Note that in the pictures above the sides of the chambers are solid blocks so that the only light available to the tree is from directly above.
