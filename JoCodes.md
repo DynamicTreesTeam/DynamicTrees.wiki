@@ -68,7 +68,7 @@ My goal was to have 20 variations for each radius of each tree species for world
 [[images/chambers1.png]]
 [[images/chambers2.png]]
 <br/>
-<i>My solution for automating tree growth. Note these are the chambers used for 1.7 - 1.12</i><br/>
+<i>My solution for automating tree growth. These are the chambers used for 1.7 - 1.12</i><br/>
 <br/>
 
 Note that in the pictures above the sides of the chambers are solid blocks so that the only light available to the tree is from directly above.
