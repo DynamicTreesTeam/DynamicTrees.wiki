@@ -4,7 +4,7 @@ Note that this page is for generating codes in `1.16`. View [this](https://paste
 
 ## Required Mods
 - [CC: Tweaked [Any]](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked)
-- [Dynamic Trees [>= 0.10.0-Beta7]](https://www.curseforge.com/minecraft/mc-mods/dynamictrees)
+- [Dynamic Trees [>= 0.10.0-Beta13]](https://www.curseforge.com/minecraft/mc-mods/dynamictrees)
  
 ## Recommended Mods
 - [Hwyla [Any]](https://www.curseforge.com/minecraft/mc-mods/hwyla)
