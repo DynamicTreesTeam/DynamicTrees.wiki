@@ -57,7 +57,7 @@ These JoCodes are the strings we store in the database to be selected and drawn 
 
 <h3>Producing tree codes</h3>
 <p>
-All we should need to do to produce the models is create approximated cylindrical growing chambers with opaque block walls in the game and let the trees grow.  Once the tree has depleted the fertility of the root node the model code can be derived from the tree shape and stored in a look up table along with the radius of the grow chamber for later use by world generation.  This process can be automated with the help of Computer Craft, and the construction of what we have called growth chambers. The process of how to construct these is detailed on [this page](https://github.com/ferreusveritas/DynamicTrees/wiki/Growth-Chambers).
+All we should need to do to produce the models is create approximated cylindrical growing chambers with opaque block walls in the game and let the trees grow.  Once the tree has depleted the fertility of the root node the model code can be derived from the tree shape and stored in a look up table along with the radius of the grow chamber for later use by world generation.  This process can be automated with the help of Computer Craft, and the construction of what we have called growth chambers. The process of how to construct these is detailed on [this page](https://github.com/ferreusveritas/DynamicTrees/wiki/Growth-Chambers)
 </p>
 
 <p>
