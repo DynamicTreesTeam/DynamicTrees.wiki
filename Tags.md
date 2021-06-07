@@ -21,7 +21,7 @@ In the below tag tables, the tag name is the raw name of the tag. The use descri
 <tr>
 <td><code>fungus_branches</code></td>
 <td>Stores any branches for the fungus trees.</td>
-<td></td>
+<td><code>logs</code></td>
 <td><a href="https://github.com/ferreusveritas/DynamicTrees/blob/1.16.5/src/main/resources/data/dynamictrees/tags/blocks/fungus_branches.json">fungus_branches.json</a></td>
 </tr>
 <tr>
