@@ -4,6 +4,7 @@
 - [What are JoCodes](https://github.com/ferreusveritas/DynamicTrees/wiki/JoCodes)
 - [Growth Chambers](https://github.com/ferreusveritas/DynamicTrees/wiki/Growth-Chambers)
 - [Thick Rings Textures](https://github.com/ferreusveritas/DynamicTrees/wiki/Thick-Rings-Texture-Script)
+- [Tags](https://github.com/ferreusveritas/DynamicTrees/wiki/Tags)
 
 ### [Tree Packs](https://github.com/ferreusveritas/DynamicTrees/wiki/Tree-Packs)
 - Leaves Properties
