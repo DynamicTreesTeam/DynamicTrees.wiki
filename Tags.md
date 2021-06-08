@@ -1,6 +1,6 @@
 Dynamic Trees for Minecraft 1.16 adds various tags in order to integrate well with the vanilla tag system and provide new tags that other mods or players can take advantage of. 
 
-Tree pack and add-on developers should note that these are not dynamically generated and must be added manually. A data generator may be added in the future to automate this. Also note that all branch tags added by Dynamic Trees will have the `dynamictrees` namespace. They will not be added for every reference on this page, but **must** be in code. 
+Tree pack and add-on developers should note that these are not dynamically generated and must be added manually. A data generator may be added in the future to automate this. Also note that all tags added by Dynamic Trees will have the `dynamictrees` namespace. They will not be added for every reference on this page, but **must** be in code. 
 
 In the below tag tables, the tag name is the raw name of the tag. The use describes what it holds and, if necessary, how it should be used. Some tags will have a vanilla equivalent, which means that all items/blocks with this tag will also have the vanilla equivalent assigned automatically. The base entries column provides a link to the tag file in base DT. 
 
