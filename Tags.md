@@ -43,7 +43,7 @@ In the below tag tables, the tag name is the raw name of the tag. The use descri
 </tr>
 <tr>
 <td><code>wart_blocks</code></td>
-<th><code>dynamictrees</code></th>
+<th><code>minecraft</code></th>
 <td>Stores any dynamic wart blocks.</td>
 <td><code>wart_blocks</code></td>
 <td><a href="https://github.com/ferreusveritas/DynamicTrees/blob/1.16.5/src/main/resources/data/dynamictrees/tags/blocks/wart_blocks.json">wart_blocks.json</a></td>
