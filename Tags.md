@@ -71,18 +71,21 @@ In the below tag tables, the tag name is the raw name of the tag. The use descri
 <table>
 <tr>
 <th>Tag Name</th>
+<th>Namespace</th>
 <th>Use</th>
 <th>Vanilla Equivalent</th>
 <th>Base Entries</th>
 </tr>
 <tr>
 <td><code>seeds</code></td>
+<th><code>dynamictrees</code></th>
 <td>Stores any regular tree seeds.</td>
 <td><code>saplings</code></td>
 <td><a href="https://github.com/ferreusveritas/DynamicTrees/blob/1.16.5/src/main/resources/data/dynamictrees/tags/items/seeds.json">seeds.json</a></td>
 </tr>
 <tr>
 <td><code>fungus_caps</code></td>
+<th><code>dynamictrees</code></th>
 <td>Stores any fungus tree seeds.</td>
 <td></td>
 <td><a href="https://github.com/ferreusveritas/DynamicTrees/blob/1.16.5/src/main/resources/data/dynamictrees/tags/items/fungus_caps.json">fungus_caps.json</a></td>
