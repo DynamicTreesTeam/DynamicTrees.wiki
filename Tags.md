@@ -8,48 +8,56 @@ In the below tag tables, the tag name is the raw name of the tag. The use descri
 <table>
 <tr>
 <th>Tag Name</th>
+<th>Namespace</th>
 <th>Use</th>
 <th>Vanilla Equivalent</th>
 <th>Base Entries</th>
 </tr>
 <tr>
 <td><code>branches_that_burn</code></td>
+<th> </th>
 <td>Stores any flammable branches.</td>
 <td><code>logs_that_burn</code></td>
 <td><a href="https://github.com/ferreusveritas/DynamicTrees/blob/1.16.5/src/main/resources/data/dynamictrees/tags/blocks/branches_that_burn.json">branches_that_burn.json</a></td>
 </tr>
 <tr>
 <td><code>fungus_branches</code></td>
+<th> </th>
 <td>Stores any branches for the fungus trees.</td>
 <td></td>
 <td><a href="https://github.com/ferreusveritas/DynamicTrees/blob/1.16.5/src/main/resources/data/dynamictrees/tags/blocks/fungus_branches.json">fungus_branches.json</a></td>
 </tr>
 <tr>
 <td><code>branches</code></td>
+<th> </th>
 <td>Stores all branches. This should include any custom branch tags.</td>
 <td><code>logs</code></td>
 <td><a href="https://github.com/ferreusveritas/DynamicTrees/blob/1.16.5/src/main/resources/data/dynamictrees/tags/blocks/branches.json">branches.json</a></td>
 </tr>
 <tr>
 <td><code>leaves</code></td>
+<th> </th>
 <td>Stores any dynamic leaves blocks.</td>
 <td><code>leaves</code></td>
 <td><a href="https://github.com/ferreusveritas/DynamicTrees/blob/1.16.5/src/main/resources/data/dynamictrees/tags/blocks/leaves.json">leaves.json</a></td>
 </tr>
 <tr>
 <td><code>wart_blocks</code></td>
+<th> </th>
 <td>Stores any dynamic wart blocks.</td>
 <td><code>wart_blocks</code></td>
 <td><a href="https://github.com/ferreusveritas/DynamicTrees/blob/1.16.5/src/main/resources/data/dynamictrees/tags/blocks/wart_blocks.json">wart_blocks.json</a></td>
 </tr>
 <tr>
 <td><code>saplings</code></td>
+<th> </th>
 <td>Stores any dynamic sapling blocks.</td>
 <td><code>saplings</code></td>
 <td><a href="https://github.com/ferreusveritas/DynamicTrees/blob/1.16.5/src/main/resources/data/dynamictrees/tags/blocks/saplings.json">saplings.json</a></td>
 </tr>
 <tr>
 <td><code>fungus_caps</code></td>
+<th> </th>
 <td>Stores any dynamic fungus caps.</td>
 <td></td>
 <td><a href="https://github.com/ferreusveritas/DynamicTrees/blob/1.16.5/src/main/resources/data/dynamictrees/tags/blocks/fungus_caps.json">fungus_caps.json</a></td>
@@ -57,7 +65,7 @@ In the below tag tables, the tag name is the raw name of the tag. The use descri
 </table>
 
 ### Foliage
-`foliage` is a custom tag for identifying foliage like grass that trees should be able to generate through. The base entries can be found [here](https://github.com/ferreusveritas/DynamicTrees/blob/1.16.5/src/main/resources/data/dynamictrees/tags/blocks/foliage.json).
+`dynamictrees:foliage` is a custom tag for identifying foliage like grass that trees should be able to generate through. The base entries can be found [here](https://github.com/ferreusveritas/DynamicTrees/blob/1.16.5/src/main/resources/data/dynamictrees/tags/blocks/foliage.json).
 
 ## Items
 <table>
