@@ -4,7 +4,7 @@ Tree packs work much like Vanilla's resource and data packs, but are both loaded
 
 ```
 trees/
-  namespace/
+  [namespace]/
     leaves_properties/
     families/
     species/
