@@ -84,4 +84,4 @@ In the below tag tables, the tag name is the raw name of the tag. The use descri
 </table>
 
 <br><br>
-These tags are valid as of `1.16.5-0.10.0-Beta15`. Previous and future versions may differ.
+These tags are valid as of `1.16.5-0.10.0-Beta16`. Previous and future versions may differ.
