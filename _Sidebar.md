@@ -16,3 +16,6 @@
 ### How it's Done
 - [1.12.2 World Generation](https://github.com/ferreusveritas/DynamicTrees/wiki/World-generation)
 
+### Credits
+- [Translation](https://github.com/ferreusveritas/DynamicTrees/wiki/Translation-Credits)
+
