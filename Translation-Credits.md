@@ -2,7 +2,7 @@ Credits for those who have helped create and maintain translations for DT and va
 
 If you speak another language and would like to help create and maintain these translations, please [join the Dynamic Trees Discord](https://discord.gg/k47bNfSN). A shared spreadsheet is maintained to keep all translations in one place and make it easy for people to contribute. 
 
-- 🇪🇸 Jorgegiral
+- 🇪🇸 [Jorgegiral](https://www.curseforge.com/members/jorgegiral/followers)
 - 🇲🇽 EdicionGamerYT
 - 🇫🇷 [19PixelsPlaced](https://www.curseforge.com/members/19pixelsplaced/)
 - 🇵🇱 [SubcarpathianSkull](https://github.com/SubcarpathianSkull)
