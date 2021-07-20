@@ -188,6 +188,7 @@ Alternatively, if you wanted the apple tree to have a 1 in 4 chance per apple dr
     }
   ]
 }
+```
 
 ### Loot Table
 Probably the most customisable drop creator, allowing you to take full advantage of vanilla's drop creator Jsons.
