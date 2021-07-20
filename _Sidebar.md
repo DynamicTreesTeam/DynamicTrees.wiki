@@ -10,6 +10,8 @@
 - Leaves Properties
 - Families
 - Species
+  - Gen Features
+  - [Drop Creators](https://github.com/ferreusveritas/DynamicTrees/wiki/Drop-Creators)
 - JoCodes
 - World Gen
 
