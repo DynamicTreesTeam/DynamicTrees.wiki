@@ -43,7 +43,7 @@ This structure applies to all drop creator types. Below are specified the drop c
 
 ## Drop Creator Types
 ### Normal
-The most simple drop creator, defining the drops to use for each "drop type". 
+The most simple drop creator, defining the drops to use for each "drop type". This drop creator's registry name is `dynamictrees:normal`. 
 
 #### Properties
 <table>
@@ -130,6 +130,7 @@ The map above takes a drops object for each drop type. This comes in two types:
 </tr>
 </table>
 
+#### Examples
 For example, if you wanted to make apple tree leaves drop apples on harvest, you could add the below to the apple tree Json: 
 
 ```json
@@ -187,3 +188,6 @@ Alternatively, if you wanted the apple tree to have a 1 in 4 chance per apple dr
     }
   ]
 }
+
+### Loot Table
+Probably the most customisable drop creator, allowing you to take full advantage of vanilla's drop creator Jsons.
