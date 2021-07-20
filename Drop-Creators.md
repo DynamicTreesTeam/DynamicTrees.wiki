@@ -39,9 +39,30 @@ The species will now drop seeds. However, this can also be done with the second 
 }
 ```
 
-This structure applies to all drop creator types. Below are specified the drop creators added by DT itself. 
+This structure applies to all [drop creator types](#types).
 
-## Drop Creator Types
+### Defaults
+Below is the default drop creator configuration, if no `drop_creators` property is specified: 
+
+```json
+{
+  "drop_creators": [
+    "log",
+    "seed",
+    "stick"
+  ]
+}
+```
+
+These are cleared if a new list is defined so that if, for example, you didn't want any drop creators active you could do the following: 
+
+```json
+{
+  "drop_creators": []
+}
+```
+
+## Types
 ### Normal
 The most simple drop creator, defining the drops to use for each "drop type". This drop creator's registry name is `dynamictrees:normal`. 
 
