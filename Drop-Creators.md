@@ -1,6 +1,14 @@
 As of 0.10.0 Beta 18, drop creators for trees are configurable via the tree pack Json system. Note that this is in early stages and will be developed upon and added to in future betas. 
 
-## Applying Custom Drop Creators
+## Description
+Drop creators control which items a dynamic tree should drop. This comes in the form of four different drop types, as listed below: 
+
+- Harvest [`dynamictrees:harvest`] - Defines the items the tree leaves drop when the tree is harvested. 
+- Voluntary [`dynamictrees:voluntary`] - Defines the items the tree leaves drop randomly over time, usually their seeds.
+- Leaves [`dyanmictrees:leaves`] - Defines the items the tree leaves drop when the leaves are destroyed individually by the player. 
+- Logs [`dynamictrees:logs`] - Defines the items the tree branches drop when the tree is harvested. 
+
+## Customisation
 The Species Json has a new array property called `drop_creators`, which is where all custom drop creators will be defined. Just like with gen features, these can be added in two ways: 
 
 1. A string which specifies the registry name of the drop creator. In this case the default configuration properties are used. 
@@ -47,8 +55,135 @@ The most simple drop creator, defining the drops to use for each "drop type".
 </tr>
 <tr>
 <td><code>drops</code></td>
-<td></td>
+<td>A map of drop types, as defined in the <a href="#description">description</a> section, to their drops object.</td>
 <td>Json Object</td>
 <td>Empty Map</td>
 </tr>
 </table>
+
+The map above takes a drops object for each drop type. This comes in two types: 
+
+<table>
+<tr>
+<th>Name</th>
+<th>ID</th>
+<th>Description</th>
+<th>Properties</th>
+</tr>
+<tr>
+<td>Normal</td>
+<td><code>dynamictrees:normal</code></td>
+<td>A regular drops list, defined by a list of items it can drop, a rarity, and a chance value.</td>
+<td>
+<table>
+<tr>
+<th>ID</th>
+<th>Type</th>
+<th>Default</th> 
+</tr>
+<tr>
+<td><code>items</code></td>
+<td>List of item stacks.</td>
+<td></td>
+</tr>
+<tr>
+<td><code>rarity</code></td>
+<td>Float</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td><code>chance</code></td>
+<td>Integer</td>
+<td>200</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td>Weighted</td>
+<td><code>dynamictrees:weighted</code></td>
+<td>A weighted drops map. Note that the rarity and chance are evenly split among the drops according to their weight.</td>
+<td>
+<table>
+<tr>
+<th>ID</th>
+<th>Type</th>
+<th>Default</th> 
+</tr>
+<tr>
+<td><code>items</code></td>
+<td>Map of item registry names to their weight.</td>
+<td></td>
+</tr>
+<tr>
+<td><code>rarity</code></td>
+<td>Float</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td><code>chance</code></td>
+<td>Integer</td>
+<td>200</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+For example, if you wanted to make apple tree leaves drop apples on harvest, you could add the below to the apple tree Json: 
+
+```json
+{
+  "_comment": "Other Apple species properties here...",
+  "drop_creators": [
+    "log",
+    "stick",
+    {
+      "name": "normal",
+      "properties": {
+        "drops": {
+          "harvest": {
+            "id": "normal",
+            "properties": {
+              "items": [
+                {
+                  "id": "apple",
+                  "Count": 1
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}
+```
+
+Alternatively, if you wanted the apple tree to have a 1 in 4 chance per apple drop to instead drop a golden apple, you could use a weighted drops list as below: 
+
+```json
+{
+  "_comment": "Other Apple species properties here...",
+  "drop_creators": [
+    "log",
+    "stick",
+    {
+      "name": "normal",
+      "properties": {
+        "drops": {
+          "harvest": {
+            "id": "weighted",
+            "properties": {
+              "items": {
+                "apple": 3,
+                "golden_apple": 1
+              },
+              "rarity": 0.8
+            }
+          }
+        }
+      }
+    }
+  ]
+}
