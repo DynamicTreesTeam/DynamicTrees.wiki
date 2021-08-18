@@ -8,10 +8,12 @@
 
 ### [Tree Packs](https://github.com/ferreusveritas/DynamicTrees/wiki/Tree-Packs)
 - Leaves Properties
+- Soil Properties
 - Families
 - Species
   - Gen Features
   - [Drop Creators](https://github.com/ferreusveritas/DynamicTrees/wiki/Drop-Creators)
+  - Sapling Recipe
 - JoCodes
 - World Gen
 
