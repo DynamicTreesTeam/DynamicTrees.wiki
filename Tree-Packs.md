@@ -21,10 +21,75 @@ So, in short, you should generally only use `dynamictrees` as the namespace, or 
 For guides on how to add leaves properties, families, etc, refer to the relevant guide on the side-bar.
 
 ## Add-ons
-When creating an add-on, tree packs are loaded automatically from the `trees` directory inside the `resources` directory. In order to be able to use your mod ID for us to register blocks and items, you will need to add the following code to your mod constructor, in which `modid` is your mod's ID, to setup a new [RegistryHandler](https://github.com/ferreusveritas/DynamicTrees/blob/1.16.5/src/main/java/com/ferreusveritas/dynamictrees/api/registry/RegistryHandler.java): 
+Add-ons can also use tree packs to define their custom entries fully using Json, and can also extend Json capabilities. 
+
+### Setting up a new add-on
+The following shows you how to start a new add-on project from scratch. If you'd prefer, you can use the [template](#template) instead. 
+
+To start creating an add-on, you first need the basic Forge MDK from their [downloads page](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.16.5.html). Follow the usual setup process. 
+
+#### Selecting a mod ID
+For mods that aim to purely add DT support to another mod, it is conventional (in 1.16+) for mod IDs to be structured in the format `dt<modid>`, in which the `modid` is the mod ID for the mod the add-on adds support to.
+
+#### Adding DT to the dev environment
+To add DT to the dev environment, you first need to add Harley's maven repository by adding the following to the `repositories` block. 
+
+##### For Groovy build scripts [`build.gradle`]
+```groovy
+maven {
+    url 'https://harleyoconnor.com/maven'
+}
+```
+
+##### For Kotlin build scripts [`build.gradle.kts`]
+```kotlin
+maven("https://harleyoconnor.com/maven")
+```
+
+Next, you need to add DT to the `dependencies` block under the `implementation` configuration, such as below: 
+
+##### For Groovy build scripts [`build.gradle`]
+```groovy
+implementation fg.deobf("com.ferreusveritas.dynamictrees:DynamicTrees-<mc version>:<dt version>")
+```
+
+##### For Kotlin build scripts [`build.gradle.kts`]
+```kotlin
+implementation(fg.deobf("com.ferreusveritas.dynamictrees:DynamicTrees-<mc version>:<dt version>"))
+```
+
+Replace `<mc_version>` with the desired MC version, and `<dt version>` with the desired DT version (generally the latest, which is currently `0.10.0-Beta25`). 
+
+Finally, refresh the Gradle project. 
+
+#### Adding DT as an FML dependency 
+Next, you will need to tell Forge that your mod depends on Dynamic Trees. This can be done by adding this to the bottom of the `mods.toml`:
+
+```toml
+[[dependencies.<modid>]]
+    modId="dynamictrees"
+    mandatory=true
+    versionRange="[0.10.0,)"
+    ordering="AFTER"
+    side="BOTH"
+```
+
+Note that you may like to update the version range as appropriate, ideally to a minimum of the same one you are using in development.
+
+Now your project should be ready, but make sure to see the ['using tree packs' section](#using-tree-packs) if you plan on using tree packs.  
+
+### Template 
+There is a simple template you can use [here](https://github.com/Harleyoc1/DynamicTreesAddOn) which has much of the above setup done for you along with a few extras like issue templates and CI. To use it, follow the instructions on its README. 
+
+Note that in the template the `RegistryHandler` setup line mentioned below is already added. 
+
+### Using tree packs
+When creating an add-on, tree packs are loaded automatically from the `trees` directory inside the `resources` directory. 
+
+However, in order to be able to use your mod ID for DT to register blocks and items, you will need to add the following code to your mod constructor, in which `modid` is your mod's ID, to setup a new [RegistryHandler](https://github.com/ferreusveritas/DynamicTrees/blob/1.16.5/src/main/java/com/ferreusveritas/dynamictrees/api/registry/RegistryHandler.java): 
 
 ```java
 RegistryHandler.setup("modid");
 ```
 
-After this point you can use your mod ID as the namespace for the trees folder. Everything works like it does in a tree pack, using the same file structure as detailed above. 
+After this point you can use your mod ID as the namespace under the trees folder. Everything works like it does in a tree pack, using the same file structure as detailed above. 
