@@ -1,4 +1,4 @@
-As of 0.10.0 Beta 26, drop creators for trees are configurable via the tree pack Json system. Note that this is in early stages and will be developed upon and added to in future betas. 
+Drop creators for trees are configurable via the tree pack Json system. Note that this is in early stages and will be developed upon and added to in future betas. 
 
 ## Description
 Drop creators control which items a dynamic tree should drop. This comes in the form of four different drop types, as listed below: 
