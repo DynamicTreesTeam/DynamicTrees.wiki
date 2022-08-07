@@ -59,7 +59,7 @@ In the below tag tables, the tag name is the raw name of the tag. The use descri
 </table>
 
 ### Foliage
-`dynamictrees:foliage` is a custom tag for identifying foliage like grass that trees should be able to generate through. The base entries can be found [here](https://github.com/ferreusveritas/DynamicTrees/blob/develop/1.16.5/src/main/generated/data/dynamictrees/tags/blocks/foliage.json).
+`dynamictrees:foliage` is a custom tag for identifying foliage like grass that trees should be able to generate through. The base entries can be found [here](https://github.com/DynamicTreesTeam/DynamicTrees/blob/develop/1.16.5/src/generated/resources/data/dynamictrees/tags/blocks/foliage.json).
 
 ## Items
 <table>
