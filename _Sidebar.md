@@ -6,7 +6,8 @@
 - [Thick Rings Textures](https://github.com/ferreusveritas/DynamicTrees/wiki/Thick-Rings-Texture-Script)
 - [Tags](https://github.com/ferreusveritas/DynamicTrees/wiki/Tags)
 
-### [Tree Packs](https://github.com/ferreusveritas/DynamicTrees/wiki/Tree-Packs)
+### Tree Packs
+[Introduction to Tree Packs](https://github.com/ferreusveritas/DynamicTrees/wiki/Tree-Packs)
 - [families](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Families)
 - [leaves_properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties)
 - [soil_properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Soil-Properties)
