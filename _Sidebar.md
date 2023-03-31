@@ -10,9 +10,10 @@
 - Leaves Properties
 - Soil Properties
 - Families
+- Fruits
+- Pods
 - Species
   - Gen Features
-  - [Drop Creators](https://github.com/ferreusveritas/DynamicTrees/wiki/Drop-Creators)
   - Sapling Recipe
 - JoCodes
 - World Gen
