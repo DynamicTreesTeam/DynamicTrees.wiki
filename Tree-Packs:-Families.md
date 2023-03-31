@@ -4,8 +4,8 @@ A family is the a base for species that share a common branch block. It sets gen
 
 ## Properties
 The following properties **MUST** be included:
-- `"common_species"`: The species that will be the default for this family. It must also be defined in the [Species](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Species) folder
-- `"common_leaves"`: The leaves properties that will be the default for this family. They must be defined in the [Leaves Properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties) folder
+- `"common_species"`: The default species for this family. It must also be defined in the [Species](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Species) folder
+- `"common_leaves"`: The default leaves properties for this family. They must be defined in the [Leaves Properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties) folder
 - `"primitive_log"`: The block that the logs are made of. The tree should drop these as items when felled.
 - `"primitive_stripped_log"`: The stripped version of the primitive log. (CAN BE OPTIONAL if disabled by generate_stripped_branch)
 
