@@ -14,8 +14,8 @@
 - [fruits](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods)
 - [pods](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods)
 - [species](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Species)
-  - Gen Features
-  - Sapling Recipe
+  - [Gen Features](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Species#gen-features)
+  - [Sapling Recipes](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Species#sapling-recipes)
 - [jo_codes](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Jocodes)
 - [world_gen](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-World-Generation)
 
