@@ -7,16 +7,16 @@
 - [Tags](https://github.com/ferreusveritas/DynamicTrees/wiki/Tags)
 
 ### [Tree Packs](https://github.com/ferreusveritas/DynamicTrees/wiki/Tree-Packs)
-- Leaves Properties
-- Soil Properties
-- Families
-- Fruits
-- Pods
-- Species
+- families
+- leaves_properties
+- soil_properties
+- fruits
+- pods
+- species
   - Gen Features
   - Sapling Recipe
-- JoCodes
-- World Gen
+- jo_codes
+- world_gen
 
 ### How it's Done
 - [1.12.2 World Generation](https://github.com/ferreusveritas/DynamicTrees/wiki/World-generation)
