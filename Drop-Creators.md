@@ -1,3 +1,5 @@
+### THIS PAGE IS NOW OBSOLTE, DROP CREATORS WERE REPLACED BY LOOT_TABLES
+
 Drop creators for trees are configurable via the tree pack Json system. Note that this is in early stages and will be developed upon and added to in future betas. 
 
 ## Description
