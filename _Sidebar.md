@@ -7,16 +7,16 @@
 - [Tags](https://github.com/ferreusveritas/DynamicTrees/wiki/Tags)
 
 ### [Tree Packs](https://github.com/ferreusveritas/DynamicTrees/wiki/Tree-Packs)
-- families
-- leaves_properties
-- soil_properties
-- fruits
-- pods
-- species
+- [families](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Families)
+- [leaves_properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties)
+- [soil_properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Soil-Properties)
+- [fruits](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods)
+- [pods](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods)
+- [species](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Species)
   - Gen Features
   - Sapling Recipe
-- jo_codes
-- world_gen
+- [jo_codes](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Jocodes)
+- [world_gen](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-World-Generation)
 
 ### How it's Done
 - [1.12.2 World Generation](https://github.com/ferreusveritas/DynamicTrees/wiki/World-generation)
