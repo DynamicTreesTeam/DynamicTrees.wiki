@@ -18,4 +18,4 @@ The following properties can be included:
 - `"max_signal_depth"`: The maximum number of blocks the tree signal will travel. This limits the size of the tree. (Default: 32)
 - `"primary_thickness"`: The radius of the branches at the tips, next to the leaves. (Default: 1)
 - `"secondary_thickness"`: The radius of the branches immediately after the ones at the tips. (Default: 2)
-- `"conifer_variants"`: Set to true if the tree has a `conifer_topper` GenFeature. (Default: false)
+- `"conifer_variants"`: Set to true if any of its species has a `conifer_topper` GenFeature. (Default: false)
