@@ -6,7 +6,7 @@ Pods are defined in the `pods` folder, and similarly to fruits they are a fruity
 
 ## Properties
 The following properties MUST be included:
-* `"item_stack"`
+* `"item_stack"`: The item the fruit/pod represents. It will select this item when middle-clicked.
 
 The following properties can be included:
 * `"type"`: Changes the overall behavior of the fruit or pod. There are no options by default, but more can be added by addons.
