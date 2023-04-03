@@ -1,11 +1,11 @@
 ## What is it
 
 ## Properties
-###The following properties MUST be included:
+### The following properties MUST be included:
 - `"primitive_leaves"`
 - `"family"`
 
-###The following properties can be included:
+### The following properties can be included:
 - `"type"`
 - `"requires_shears"`
 - `"cell_kit"`
@@ -20,6 +20,6 @@
 - `"seed_drop_chances"`
 - `"color"`
 
-###The following properties are only applicable SCRUFFY type leaves properties
+### The following properties are only applicable SCRUFFY type leaves properties
 - `"scruffy_leaf_chance"`
 - `"scruffy_max_hydro"`
