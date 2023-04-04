@@ -24,6 +24,8 @@ This file contains an array of elements, each handling a case of biomes where Dy
   * `"density"`: A number or a [function](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-World-Generation#density-functions) to configure the radii of the trees that generate. A higher density means smaller trees more packed together, a lower density produces larger trees spaced apart more.
   * `"chance"`: A number between 0 and 1 that defines the chance for a tree to generate on each valid spot.
 
+It is important to note that depending on how the species selector is set up, the generation could be either completely replaced OR the new trees can be added to the existing pool.
+
 ## feature_cancellers.json
 This file contains an array of elements, each handling a case where cancellers should be applied.
 Every element must have these properties:
