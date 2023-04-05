@@ -18,20 +18,35 @@ The array elements allow for multiple values that apply together with as if an A
 However these array elements apply together as if an OR was used.
 * `"names_or"`: An array of biome names
 
-All of these names, types and categories can be reversed by using "!" (as not). For example:
+<details>
+<summary>All of these names, types and categories can be reversed by using "!" (as not). </summary>
+
+For example:
 * `"type": "!sandy"` any biome that is not of sandy type
 * `"names": ["!minecraft:plains", "!minecraft:forest"]` Every biome except forest and plains.
 
-Biome names can use regular expressions, for example:
+</details> 
+<details>
+
+<summary>Biome names can use regular expressions.</summary>
+
+For example:
 * `"minecraft:.*"` will select all minecraft biomes
 * `".*hills.*"` will select any biome with "hills" in the name
 * `"!.*wooded.*"` will select every biome except those with "wooded" in the name
 
-On top of these, all of these properties can be included within OR, AND, and NOT objects, to fully combine them in binary operation. For example:
+</details>
+<details>
+
+<summary>All of these properties can be included within OR, AND, and NOT array objects, to fully combine them in binary operation. </summary>
+
+For example:
 ```json
 "AND": [{"OR": [{"type": "cold"}, {"type": "snowy"}, {"type": "coniferous"}]},{"types": ["overworld", "!spooky", "!rare"]}]
 ```
 This selects biomes that are cold, snowy OR coniferous, AND that are of type overworld but NOT spooky AND NOT rare
+
+</details>
 
 ### Species Selectors
 The species selector defines the species that will be selected to generate in a structure similar to that of a weighted list. There are two parameters used here. `random` and `method`. 
