@@ -117,7 +117,7 @@ Dynamic Trees Plus adds {`dynamictreesplus:cactus`} to cancel cacti.
 
 ## default.json
 This file contains an array of elements, each handling a case of biomes where Dynamic Trees will be generated.
-* `"select"`: The biomes selected to apply these cancellers to. Must be a valid [biome selector]
+* `"select"`: The biomes selected to apply these cancellers to. Must be a valid [biome selector](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-World-Generation#biome-selectors)
 * `"apply"`: An object, or an array of objects with the properties `species`, `density` and `chance`.
   * `"species"`: A single species id or a [species selector](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-World-Generation#species-selectors).
   * `"density"`: A number or a [function](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-World-Generation#density-functions) to configure the radii of the trees that generate. A higher density means smaller trees more packed together, a lower density produces larger trees spaced apart more.
