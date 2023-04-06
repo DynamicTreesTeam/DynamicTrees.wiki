@@ -23,6 +23,18 @@ So, in short, you should generally only use `dynamictrees` as the namespace, or 
 
 For guides on how to add leaves properties, families, etc, refer to the relevant guide on the side-bar.
 
+- [families](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Families)
+- [leaves_properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties)
+- [soil_properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Soil-Properties)
+- [fruits](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods)
+- [pods](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods)
+- [species](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Species)
+  - [Gen Features](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Species#gen-features)
+  - [Sapling Recipes](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Species#sapling-recipes)
+  - [Environment Factors](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Species#environment-factors)
+- [jo_codes](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Jocodes)
+- [world_gen](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-World-Generation)
+
 ## Add-ons
 Add-ons can also use tree packs to define their custom entries fully using Json, and can also extend Json capabilities. 
 
