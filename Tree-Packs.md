@@ -29,9 +29,6 @@ For guides on how to add leaves properties, families, etc, refer to the relevant
 - [fruits](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods)
 - [pods](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods)
 - [species](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Species)
-  - [Gen Features](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Species#gen-features)
-  - [Sapling Recipes](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Species#sapling-recipes)
-  - [Environment Factors](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Species#environment-factors)
 - [jo_codes](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Jocodes)
 - [world_gen](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-World-Generation)
 
