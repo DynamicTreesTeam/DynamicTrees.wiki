@@ -13,8 +13,10 @@ The basic elements for a selector are the following, by default when applied tog
 * `"type"`: A biome type from forge's biome dictionary (forge's biome tags)
 * `"category"`: A biome category (vanilla's version of biome tags)
 The array elements allow for multiple values that apply together with as if an AND was used. 
+* `"tag"`: A biome tag 
 * `"names"`: An array of biome names
 * `"types"`: An array of biome types
+* `"tags"`: An array of biome tags
 However these array elements apply together as if an OR was used.
 * `"names_or"`: An array of biome names
 
