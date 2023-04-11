@@ -107,7 +107,7 @@ Dynamic Trees includes a vast array of these features: (Addons can add their own
   * `"place_chance"`: The chance on every attempt that a pod block will be placed. (Default: 0.125)
 
 </details></li>
-<li><code>"vines"</code>: Generates vines on the leaves, like in jungle trees.
+<li><code>"vines"</code>: Generates vines blocks hanging from the leaves, like in jungle trees.
   <details><summary>properties:</summary>
 
   * `"vine_type"`: The type of vine. Can be `{side, ceiling, floor}`. (Default: `side`)
@@ -129,7 +129,7 @@ Dynamic Trees includes a vast array of these features: (Addons can add their own
 
 </details></li>
 <li><code>"conifer_topper"</code>: Generates a pointy tip on conifer trees. 
-If this feature is used, the family containing this species must have the `conifer_topper` property set to `TRUE`.
+If this feature is used, the family containing this species must have the <code>conifer_topper</code> property set to <code>TRUE</code>.
   <details><summary>properties:</summary>
 
   * `"leaves_properties"`: The leaves placed. If not set the species' leaves will be used instead. They must first be defined in the [leaves properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties) folder. (Default: none)
@@ -141,7 +141,7 @@ If this feature is used, the family containing this species must have the `conif
   * `"mound_cutoff_radius"`: The minimum radius for the tree to generate a mound. (Default: 5)
 
 </details></li>
-<li><code>"roots"</code>: Generates big roots around the base of the trunk, like the dark oak tree. If this feature is used, the family containing this species must have the `generate_surface_root` property set to `TRUE`.
+<li><code>"roots"</code>: Generates big roots around the base of the trunk, like the dark oak tree. If this feature is used, the family containing this species must have the <code>generate_surface_root</code> property set to <code>TRUE</code>.
   <details><summary>properties:</summary>
 
   * `"min_trunk_radius"`: The minimum radius for the tree to generate roots. (Default: 13)
@@ -161,32 +161,51 @@ If this feature is used, the family containing this species must have the `conif
   * `"min_radius"`: The minimum radius of the trunk for it to flare. (Default: 6)
 
 </details></li>
-<li><code>"undergrowth"</code>: 
-  <details><summary>properties:</summary>
+<li><code>"undergrowth"</code>: Generates non-dynamic bushes around the base, used in jungle trees.
 
 </details></li>
-<li><code>"podzol"</code>: 
-  <details><summary>properties:</summary>
+<li><code>"podzol"</code>: Slowly generates podzol under the tree after growth.
 
 </details></li>
-<li><code>"bush"</code>: 
+<li><code>"bush"</code>: Generates a bush (using non-dynamic blocks) instead of a tree.
+This feature is deprecated and it is recommended to create a bush species instead.
   <details><summary>properties:</summary>
 
-</details></li>
-<li><code>"huge_mushroom"</code>: 
-  <details><summary>properties:</summary>
+  * `"biome_predicate"`:
+  * `"log"`:
+  * `"leaves"`:
+  * `"secondary_leaves"`:
+  * `"secondary_leaves_chance"`:
 
 </details></li>
-<li><code>"huge_mushrooms"</code>: 
+<li><code>"huge_mushroom"</code>: Generates a huge mushroom instead of a tree.
   <details><summary>properties:</summary>
 
-</details></li>
-<li><code>"mushroom_rot"</code>: 
-  <details><summary>properties:</summary>
+  * `"mushroom"`: The block used for the mushroom cap. (Default: `minecraft:red_mushroom_block`)
+  * `"stem"`: The block used for the mushroom stem. (Default: `minecraft:mushroom_stem`)
 
 </details></li>
-<li><code>"rot_soil"</code>: 
+<li><code>"huge_mushrooms"</code>: Generates multiple huge mushrooms instead of a tree.
   <details><summary>properties:</summary>
+
+  * `"mushroom"`: The block used for the mushroom cap. (Default: `minecraft:red_mushroom_block`)
+  * `"stem"`: The block used for the mushroom stem. (Default: `minecraft:mushroom_stem`)
+  * `"max_mushrooms"`: The maximum amount of mushrooms placed. (Default: 2)
+  * `"max_attempts"`: The maximum amount of attempts to place a mushroom. (Default: 4)
+
+</details></li>
+<li><code>"mushroom_rot"</code>: Places a mushroom on the ground after a tree roots away.
+  <details><summary>properties:</summary>
+
+  * `"mushroom"`: A mushroom placed after rot. (Default: `minecraft:brown_mushroom`)
+  * `"alternate_mushroom"`: A secondary mushroom placed after rot. (Default: `minecraft:red_mushroom`)
+  * `"alternate_mushroom_chance"`: Chance that the mushroom placed will be the secondary one. (Default: 0.25)
+
+</details></li>
+<li><code>"rot_soil"</code>: Replaces the ground block after a tree roots away.
+  <details><summary>properties:</summary>
+
+  * `"rotten_soil"`: The block placed after rot. (Default: `minecraft:dirt`)
 
 </details></li>
 <li><code>"biome_predicate"</code>: 
