@@ -9,7 +9,7 @@ The following properties MUST be included:
 * `"item_stack"`: The item the fruit/pod represents. It will select this item when middle-clicked.
 
 The following properties can be included:
-* `"type"`: Changes the overall behavior of the fruit or pod. There are no options by default, but more can be added by addons.
+* `"type"`: Allows for custom behavior beyond these properties. There are no options by default, but more can be added by addons.
 * `"max_age"`: The maximum age value for the block. (Default for fruits: 3, Default for pods: 2)
 * `"block_shapes"`: A list of the shapes for the hitbox of each stage of growth. For more info go to [this section](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-Fruits-and-Pods#block-shapes).
 * `"can_bone_meal"`: Whether the fruit or pod will grow when bone-mealed. (Default for fruits: false, Default for pods: true)
