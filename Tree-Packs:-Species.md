@@ -89,7 +89,7 @@ Features can be further configured by modifying their properties. Each feature h
 
 </details>
 
-Dynamic Trees includes a vast array of these features: (Addons can add their own custom features)
+By default, Dynamic Trees includes a vast array of these generation features that can be used by Tree Packs without any other additional mods. However, addons can easily add new features for their trees and in turn be available to use in Tree Packs as well.
 <ul>
 <li><code>"fruit"</code>: This feature generates a specified fruit under the tree's leaves. The "fruit" property is <b>required</b>.
   <details><summary>properties:</summary>
@@ -120,12 +120,21 @@ Dynamic Trees includes a vast array of these features: (Addons can add their own
   * `"fruiting_radius"`: The minimum radius for the base of the trunk before fruit start to grow. (Default: -1, meaning no vines generate during growth)
 
 </details></li>
-<li><code>"bee_nest"</code>: 
+<li><code>"bee_nest"</code>: This feature adds a chance to generate bee nests under the branches of the tree.
   <details><summary>properties:</summary>
 
+  * `"nest_block"`: The block that gets generated. (Default: `minecraft:bee_nest`)
+  * `"max_height"`: The maximum height that a nest block will be placed on. (Default: 32)
+  * `"max_count"`: The maximum ammount of nests. (Default: 1)
+
 </details></li>
-<li><code>"shroomlight"</code>: 
+<li><code>"shroomlight"</code>: This feature generates a block under branches just like shroomlight in nether fungi trees.
   <details><summary>properties:</summary>
+
+  * `"shroomlight_block"`: The block that gets generated. (Default: `minecraft:shroomlight`)
+  * `"max_height"`: The maximum height that a block will be placed on. (Default: 32)
+  * `"place_chance"`: The chance for a block to be placed on each attempt. (Default: 0.4)
+  * `"max_count"`: The maximum ammount of blocks. (Default: 4)
 
 </details></li>
 <li><code>"conifer_topper"</code>: Generates a pointy tip on conifer trees. 
@@ -167,7 +176,7 @@ If this feature is used, the family containing this species must have the <code>
 This feature is deprecated and it is recommended to create a bush species instead.
   <details><summary>properties:</summary>
 
-  * `"biome_predicate"`:
+  * `"biome_predicate"`: A [biome selector](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-World-Generation#biome-selectors) for the biomes where the feature will be generated. (Default is any biome)
   * `"log"`:
   * `"leaves"`:
   * `"secondary_leaves"`:
@@ -204,12 +213,20 @@ This feature is deprecated and it is recommended to create a bush species instea
   * `"rotten_soil"`: The block placed after rot. (Default: `minecraft:dirt`)
 
 </details></li>
-<li><code>"biome_predicate"</code>: 
+<li><code>"biome_predicate"</code>: The biome predicate allows to configure a feature to only generate in certain biomes. The "gen_feature" property is <b>required</b>.
   <details><summary>properties:</summary>
 
+  * `"gen_feature"`: The generation feature to apply the predicate to.
+  * `"biome_predicate"`: A [biome selector](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-World-Generation#biome-selectors) for the biomes where the feature will be generated. (Default is any biome)
+  * `"only_world_gen"`: Whether the feature should only be applied in world gen. (default: false)
+
 </details></li>
-<li><code>"random_predicate"</code>: 
+<li><code>"random_predicate"</code>: The random predicate allows to configure a feature to only generate sometimes. The "gen_feature" property is <b>required</b>.
   <details><summary>properties:</summary>
+
+  * `"gen_feature"`: The generation feature to apply the predicate to.
+  * `"place_chance"`: The probability for the feature to generate. (Default: 0.5)
+  * `"only_world_gen"`: Whether the feature should only be applied in world gen. (default: false)
 
 </details></li>
 <li><code>"alt_leaves"</code>: Makes a percentage of the tree's leaves change into another type of leaves. Either "alt_leaves" or "alt_leaves_block" is <b>required</b>.
