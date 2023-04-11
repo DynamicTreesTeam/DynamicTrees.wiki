@@ -6,6 +6,7 @@ The following properties MUST be included:
 
 The following properties can be included:
 - General
+  - `"type"`: Allows for custom behavior beyond these properties. The options are {`nether_fungus, swamp_oak, palm`}. More can be added by addons. (Default is none)
   - `"always_show_on_waila"`: On true, will always show species under the block indicator (when waila, hwyla or similar is installed). On false, it will never show up. On `null` it will only show up when the species is not the family's common species. (Default: null)
   - `"transformable"`: Whether transformation potions can be used on this species (Default: true)
   - `"leaves_properties"`: What leaves properties will be used. They must first be defined in the [Leaves Properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties) folder. (By default it will be the family's common leaves)
