@@ -95,20 +95,29 @@ Dynamic Trees includes a vast array of these features: (Addons can add their own
   <details><summary>properties:</summary>
 
   * `"fruit"`: The fruit that will generated. It must first be defined in the [fruits](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods) folder.
-  * `"quantity"`: The amount of attempts on every tree pulse during growth.
-  * `"fruiting_radius"`: The minimum radius for the base of the trunk before fruit start to grow.
-  * `"place_chance"`: The chance on every attempt that a fruit block will be placed.
+  * `"quantity"`: The amount of attempts during growth on every tree pulse. (Default: 4)
+  * `"fruiting_radius"`: The minimum radius for the base of the trunk before fruit start to grow. (Default: 8)
+  * `"place_chance"`: The chance on every attempt that a fruit block will be placed. (Default 1.0)
 
 </details></li>
 <li><code>"pod"</code>: This feature generates a specified pod on the tree's branches. The "pod" property is <b>required</b>.
   <details><summary>properties:</summary>
 
   * `"pod"`: The pod that will generated. It must first be defined in the [pods](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods) folder.
-  * `"place_chance"`: The chance on every attempt that a pod block will be placed
+  * `"place_chance"`: The chance on every attempt that a pod block will be placed. (Default: 0.125)
 
 </details></li>
-<li><code>"vines"</code>: 
+<li><code>"vines"</code>: Generates vines on the leaves, like in jungle trees.
   <details><summary>properties:</summary>
+
+  * `"vine_type"`: The type of vine. Can be `{side, ceiling, floor}`. (Default: `side`)
+  * `"block"`: The vine block used. (Default: `minecraft:vines`)
+  * `"tip_block"`: When using `ceiling` or `floor` type, the block at the tips. (Default: none)
+  * `"quantity"`: The amount of vines that will be attempted to place (Default 4)
+  * `"max_length"`: The maximum length of the vine column. (Default: 8)
+  * `"vertical_spread"`: The variation in angle (degrees) for the ray used to place the vines. (Default: 60)
+  * `"ray_distance"`: The max distance from the ray used to place the vines. (Default: 5)
+  * `"fruiting_radius"`: The minimum radius for the base of the trunk before fruit start to grow. (Default: -1, meaning no vines generate during growth)
 
 </details></li>
 <li><code>"bee_nest"</code>: 
@@ -175,13 +184,13 @@ Dynamic Trees includes a vast array of these features: (Addons can add their own
   <details><summary>properties:</summary>
 
 </details></li>
-<li><code>"alt_leaves"</code>: Either "alt_leaves" or "alt_leaves_block" is <b>required</b>.
+<li><code>"alt_leaves"</code>: Makes a percentage of the tree's leaves change into another type of leaves. Either "alt_leaves" or "alt_leaves_block" is <b>required</b>.
   <details><summary>properties:</summary>
 
   * `"alt_leaves"`: The leaves properties that will be used. They must first be defined in the [leaves properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties) folder.
   * `"alt_leaves_block"`: Alternatively, instead of using leaves properties a simple block can be used.
-  * `"place_chance"`: The chance on every attempt that random leaf block will be swapped for the alt leaves.
-  * `"quantity"`: The amount of leaves that will be swapped at once on each valid attempt.
+  * `"place_chance"`: The chance on every attempt that random leaf block will be swapped for the alt leaves. (Default: 0.5)
+  * `"quantity"`: The amount of leaves that will be attempted to be swapped on every pulse. (Default: 5)
 
 </details></li>
 </ul>
