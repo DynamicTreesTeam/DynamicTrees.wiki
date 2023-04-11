@@ -20,3 +20,4 @@ The following properties can be included:
 - `"primary_thickness"`: The radius of the branches at the tips, next to the leaves. (Default: 1)
 - `"secondary_thickness"`: The radius of the branches immediately after the ones at the tips. (Default: 2)
 - `"conifer_variants"`: Set to true if any of its species has a `conifer_topper` GenFeature. (Default: false)
+- `"loot_volume_multiplier"`: Multiplies the volume used to calculate the amount of logs and sticks dropped. (Default: 1.0)
