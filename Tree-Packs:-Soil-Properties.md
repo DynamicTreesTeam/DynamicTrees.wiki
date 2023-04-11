@@ -11,7 +11,7 @@ The following properties MUST be included:
 * `"acceptable_soils"`: The list of soil tags that this rooty soil belongs to.
 
 The following properties can be included:
-* `"type"`: Changes the overall behavior of the soil. The options are {`water, spreadable`}. More can be added by addons. (Default: not set)
+* `"type"`: Allows for custom behavior beyond these properties. The options are {`water, spreadable`}. More can be added by addons. (Default is none)
 * `"substitute_soil"`: Another soil properties, when a tree is planted on this primitive soil the block will turn into its substitute soil instead, and this one will not have its own rooty block. Example: farmland turns to rooty dirt when a tree is planted on it, so there is no rooty farmland block. (Default: not set)
 * `"block_registry_name"`: The registry name of the block (By default it uses "rooty_" + the name of the file)
 
