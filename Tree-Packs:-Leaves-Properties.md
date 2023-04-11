@@ -6,7 +6,7 @@ The following properties MUST be included:
 - `"primitive_leaves"`: The block the leaves are made of. These will drop when sheared
 
 The following properties can be included:
-- `"type"`: Changes the overall behavior of the leaves. The options are {`solid, wart, palm, scruffy`}. More can be added by addons. (Default is not set)
+- `"type"`: Allows for custom behavior beyond these properties. The options are {`solid, wart, palm, scruffy`}. More can be added by addons. (Default is none)
 - `"cell_kit"`: The shape logic of the leaves. The options are {`deciduous, conifer, acacia, dark_oak, bare, palm, nether_fungus`}. More can be added by addons. (Default: `deciduous`)
 - `"smother"`: The maximum count of leaves a leaf block can have on top before dying (Default: 4)
 - `"light_requirement"`: The minimum light value for the leaves not to die (Default:12)
