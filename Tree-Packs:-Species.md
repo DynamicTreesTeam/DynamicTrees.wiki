@@ -13,7 +13,7 @@ The following properties can be included:
   - `"mega_species"`: The species' mega variant, if it has one. (Default: none)
   - `"can_bone_meal_tree"`: Whether bonemeal can be used to grow the tree. (Default: true)
   - `"acceptable_soils"`: A list of the soil tags this tree can be planted on. (Default: `["dirt_like"]`)
-  - `"features"`: A list of the [generation features](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties) of this species.
+  - `"features"`: An array of the [generation features](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-Species#gen-features) of this species.
   - `"does_rot"`: Whether the tree branches decay when the conditions aren't feasible. (Default: true)
 - Growth properties
   - `"tapering"`: How much the tree thickens per block from the branches to the base.
@@ -41,8 +41,8 @@ The following properties can be included:
   - `"primitive_saplings"`: An array of [sapling recipes](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-Species#sapling-recipes) to obtain the seed from the sapling or vice-versa.
   - `"seasonal_seed_drop_offset"`: [When a season mod is installed] The offset from summer that the species is on season for voluntarily dropping seeds. Affects expansion of forests. (Min: 0.0, Max: 4.0, Default: 0.0)
 - Fruits and pods
-  - `"fruits"`: A list of all the fruits assigned to this species (Default: none)
-  - `"pods"`: A list of all the pods assigned to this species (Default: none)
+  - `"fruits"`: A list of all the fruits assigned to this species. The `fruit` [feature](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-Species#gen-features) must still be added for fruit to generate. (Default: none)
+  - `"pods"`: A list of all the pods assigned to this species. The `pod` [feature](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-Species#gen-features) must still be added for pods to generate. (Default: none)
   - `"seasonal_fruiting_offset"`: [When a season mod is installed] The offset from summer that the species is on season for generating fruit. Affects fruit/pod production. (Min: 0.0, Max: 4.0, Default: 0.0)
   - `"inherit_fruiting_offset_to_fruits"`: If set to true, the `"seasonal_fruiting_offset"` will be inherited to the fruits' `"season_offset"`. (Default: false)
   - `"inherit_fruiting_offset_to_pods"`: If set to true, the `"seasonal_fruiting_offset"` will be inherited to the pods' `"season_offset"`. (Default: false)
@@ -53,7 +53,138 @@ The following properties can be included:
   - `"perfect_biomes"`: A list of biomes for which suitability will always be 1.0 (the max value), despite the environmental factors. (Default: none)
 
 ### Gen Features
-//to-do
+Generation features are additional things added to trees either during world generation or when growing naturally.
+
+Features can be further configured by modifying their properties. Each feature has its own configuration, and some properties must be included for it to work properly. If no property needs to be modified the feature with its default configuration can be added by including the name directly instead of using an object.
+
+<details>
+
+<summary>Including default properties without configuring them</summary>
+
+```json
+    "features" : [
+        "bottom_flare",
+        "mound",
+        "roots"
+    ]
+```
+
+</details>
+<details>
+
+<summary>Using a configured feature</summary>
+
+```json
+    "features" : [
+        {
+            "name": "rot_soil",
+            "properties": {
+                "rotten_soil": "podzol"
+            }
+        },
+        "mushroom_rot",
+        "bee_nest"
+    ]
+```
+
+</details>
+
+Dynamic Trees includes a vast array of these features: (Addons can add their own custom features)
+<ul>
+<li><code>"fruit"</code>: This feature generates a specified fruit under the tree's leaves. The "fruit" property is <b>required</b>.
+  <details><summary>properties:</summary>
+
+  * `"fruit"`: The fruit that will generated. It must first be defined in the [fruits](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods) folder.
+  * `"quantity"`: The amount of attempts on every tree pulse during growth.
+  * `"fruiting_radius"`: The minimum radius for the base of the trunk before fruit start to grow.
+  * `"place_chance"`: The chance on every attempt that a fruit block will be placed.
+
+</details></li>
+<li><code>"pod"</code>: This feature generates a specified pod on the tree's branches. The "pod" property is <b>required</b>.
+  <details><summary>properties:</summary>
+
+  * `"pod"`: The pod that will generated. It must first be defined in the [pods](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods) folder.
+  * `"place_chance"`: The chance on every attempt that a pod block will be placed
+
+</details></li>
+<li><code>"vines"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"bee_nest"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"shroomlight"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"conifer_topper"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"mound"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"roots"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"clear_volume"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"bottom_flare"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"undergrowth"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"podzol"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"bush"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"huge_mushroom"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"huge_mushrooms"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"mushroom_rot"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"rot_soil"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"biome_predicate"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"random_predicate"</code>: 
+  <details><summary>properties:</summary>
+
+</details></li>
+<li><code>"alt_leaves"</code>: Either "alt_leaves" or "alt_leaves_block" is <b>required</b>.
+  <details><summary>properties:</summary>
+
+  * `"alt_leaves"`: The leaves properties that will be used. They must first be defined in the [leaves properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties) folder.
+  * `"alt_leaves_block"`: Alternatively, instead of using leaves properties a simple block can be used.
+  * `"place_chance"`: The chance on every attempt that random leaf block will be swapped for the alt leaves.
+  * `"quantity"`: The amount of leaves that will be swapped at once on each valid attempt.
+
+</details></li>
+</ul>
 
 ### Sapling Recipes
 //to-do
