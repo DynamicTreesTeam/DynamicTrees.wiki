@@ -161,12 +161,8 @@ If this feature is used, the family containing this species must have the <code>
   * `"min_radius"`: The minimum radius of the trunk for it to flare. (Default: 6)
 
 </details></li>
-<li><code>"undergrowth"</code>: Generates non-dynamic bushes around the base, used in jungle trees.
-
-</details></li>
-<li><code>"podzol"</code>: Slowly generates podzol under the tree after growth.
-
-</details></li>
+<li><p><code>"undergrowth"</code>: Generates non-dynamic bushes around the base, used in jungle trees.</p></li>
+<li><p><code>"podzol"</code>: Slowly generates podzol under the tree after growth.</p></li>
 <li><code>"bush"</code>: Generates a bush (using non-dynamic blocks) instead of a tree.
 This feature is deprecated and it is recommended to create a bush species instead.
   <details><summary>properties:</summary>
