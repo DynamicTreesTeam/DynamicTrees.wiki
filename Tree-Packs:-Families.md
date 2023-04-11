@@ -10,7 +10,7 @@ The following properties **MUST** be included:
 - `"primitive_stripped_log"`: The stripped version of the primitive log. (CAN BE OPTIONAL if disabled by generate_stripped_branch)
 
 The following properties can be included:
-- `"type"`: Changes the overall behavior of the family. The options are {`nether_fungus`}. More can be added by addons. (Default is not set)
+- `"type"`: Allows for custom behavior beyond these properties. The options are {`nether_fungus`}. More can be added by addons. (Default is none)
 - `"max_branch_radius"`: The maximum radius the block can be. 8 is a full block. (Default: 8. Min: 1. Max: 24)
 - `"stick"`: The stick item that the tree drops when with the logs. (Default: `minecraft:stick`)
 - `"generate_surface_root"`: If set to true, surface root blocks will be generated. (Default: false)
