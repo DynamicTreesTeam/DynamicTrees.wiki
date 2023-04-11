@@ -221,6 +221,20 @@ This feature is deprecated and it is recommended to create a bush species instea
   * `"quantity"`: The amount of leaves that will be attempted to be swapped on every pulse. (Default: 5)
 
 </details></li>
+<li><code>"root_system"</code>: Generates an underground pillar of blocks after the tree is placed during world generation, like with azalea trees.
+  <details><summary>properties:</summary>
+
+  * `"max_root_column_height"`: 
+  * `"root_radius"`: 
+  * `"root_replaceable_tag"`: 
+  * `"root_replacement_attempts"`: 
+  * `"root_block"`: 
+  * `"hanging_root_radius"`: 
+  * `"hanging_root_vertical_span"`: 
+  * `"hanging_root_replacement_attempts"`: 
+  * `"hanging_root_block"`: 
+
+</details></li>
 </ul>
 
 ### Sapling Recipes
