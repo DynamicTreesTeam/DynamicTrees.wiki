@@ -113,7 +113,7 @@ Dynamic Trees includes a vast array of these features: (Addons can add their own
   * `"vine_type"`: The type of vine. Can be `{side, ceiling, floor}`. (Default: `side`)
   * `"block"`: The vine block used. (Default: `minecraft:vines`)
   * `"tip_block"`: When using `ceiling` or `floor` type, the block at the tips. (Default: none)
-  * `"quantity"`: The amount of vines that will be attempted to place (Default 4)
+  * `"quantity"`: The amount of vines that will be attempted to be placed. (Default 4)
   * `"max_length"`: The maximum length of the vine column. (Default: 8)
   * `"vertical_spread"`: The variation in angle (degrees) for the ray used to place the vines. (Default: 60)
   * `"ray_distance"`: The max distance from the ray used to place the vines. (Default: 5)
@@ -128,24 +128,37 @@ Dynamic Trees includes a vast array of these features: (Addons can add their own
   <details><summary>properties:</summary>
 
 </details></li>
-<li><code>"conifer_topper"</code>: 
+<li><code>"conifer_topper"</code>: Generates a pointy tip on conifer trees. 
+If this feature is used, the family containing this species must have the `conifer_topper` property set to `TRUE`.
   <details><summary>properties:</summary>
 
-</details></li>
-<li><code>"mound"</code>: 
-  <details><summary>properties:</summary>
+  * `"leaves_properties"`: The leaves placed. If not set the species' leaves will be used instead. They must first be defined in the [leaves properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties) folder. (Default: none)
 
 </details></li>
-<li><code>"roots"</code>: 
+<li><code>"mound"</code>: Used to create a 5x4x5 rounded mound that is one block higher than the ground surface. This is meant to replicate the appearance of a root hill and gives generated surface roots a better appearance.
   <details><summary>properties:</summary>
 
-</details></li>
-<li><code>"clear_volume"</code>: 
-  <details><summary>properties:</summary>
+  * `"mound_cutoff_radius"`: The minimum radius for the tree to generate a mound. (Default: 5)
 
 </details></li>
-<li><code>"bottom_flare"</code>: 
+<li><code>"roots"</code>: Generates big roots around the base of the trunk, like the dark oak tree. If this feature is used, the family containing this species must have the `generate_surface_root` property set to `TRUE`.
   <details><summary>properties:</summary>
+
+  * `"min_trunk_radius"`: The minimum radius for the tree to generate roots. (Default: 13)
+  * `"level_limit"`: The length of the roots in blocks. (Default: 2)
+  * `"scale_factor"`: The size of the roots is defined by dividing the radius of the trunk by this factor. (Default: 24)
+
+</details></li>
+<li><code>"clear_volume"</code>: Erases a 3x3 volume of blocks that could potentially get in the way during world generation.
+  <details><summary>properties:</summary>
+
+  * `"height"`: The height of the volume from the base of the tree that blocks will be cleared from. (Default: 8)
+
+</details></li>
+<li><code>"bottom_flare"</code>: Put a cute little flare on the bottom of trees like dark oak.
+  <details><summary>properties:</summary>
+
+  * `"min_radius"`: The minimum radius of the trunk for it to flare. (Default: 6)
 
 </details></li>
 <li><code>"undergrowth"</code>: 
