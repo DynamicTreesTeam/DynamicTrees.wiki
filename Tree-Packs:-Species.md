@@ -147,7 +147,7 @@ If this feature is used, the family containing this species must have the <code>
 <li><code>"mound"</code>: Used to create a 5x4x5 rounded mound that is one block higher than the ground surface. This is meant to replicate the appearance of a root hill and gives generated surface roots a better appearance.
   <details><summary>properties:</summary>
 
-  * `"mound_cutoff_radius"`: The maximum radius for the tree to generate a mound. (Default: 5)
+  * `"mound_cutoff_radius"`: Trees with a smaller radius than this value will generate a smaller 3x3 mound instead. (Min: 0, Max: 8, Default: 5)
 
 </details></li>
 <li><code>"roots"</code>: Generates big roots around the base of the trunk, like the dark oak tree. If this feature is used, the family containing this species must have the <code>generate_surface_root</code> property set to <code>TRUE</code>.
