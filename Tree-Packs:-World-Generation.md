@@ -139,8 +139,8 @@ Every element must have these properties:
 
 ## Debugging
 When working on world generation, it might be useful to enable the debug feature to find what issues are preventing your trees from generating how you want.
-To do this, find the serverconfig file located in:
-`saves/[your world]/serverconfig/dynamictrees-server.toml` and set `debug=true` at the bottom of the file.
+
+To do this, find the serverconfig file located in `saves/[your world]/serverconfig/dynamictrees-server.toml` and set `debug=true` at the bottom of the file.
 
 Now, when exploring the world you will find colored concrete blocks that show the [Poisson Discs](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/World-generation#decide-tree-locations-with-a-stipling-algorithm). 
 ![image](https://github.com/DynamicTreesTeam/DynamicTrees/assets/6750207/76183158-e83b-44ac-a650-a8577b6f9dbf)
