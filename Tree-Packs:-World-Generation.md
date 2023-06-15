@@ -139,7 +139,8 @@ Every element must have these properties:
 
 ## Debugging
 When working on world generation, it might be useful to enable the debug feature to find what issues are preventing your trees from generating how you want.
-To do this, find the serverconfig file located in `saves/[your world]/serverconfig/dynamictrees-server.toml` and set `debug=true` at the bottom of the file.
+To do this, find the serverconfig file located in:
+`saves/[your world]/serverconfig/dynamictrees-server.toml` and set `debug=true` at the bottom of the file.
 
 Now, when exploring the world you will find colored concrete blocks that show the [Poisson Discs](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/World-generation#decide-tree-locations-with-a-stipling-algorithm). 
 ![image](https://github.com/DynamicTreesTeam/DynamicTrees/assets/6750207/76183158-e83b-44ac-a650-a8577b6f9dbf)
@@ -148,5 +149,10 @@ The color of the block in the center of the disc will show you WHY a tree failed
 * <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/99/Blue_Concrete.png/revision/latest?cb=20200226013657"  width="20" height="20"> BLUE: **Failed Chance**. The probability that a tree generates was defined as less than 1 and thus some trees do not generate.
 * <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/76/Brown_Concrete.png/revision/latest?cb=20200307220637"  width="20" height="20"> BROWN: **Failed Soil**. The tree that attempted to generate there cannot be planted on the block that was in that spot.
 * <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/8/8b/Yellow_Concrete.png/revision/latest?cb=20200317232054"  width="20" height="20"> YELLOW: **Unhandled Biome**. No worldgen file defines what to do with this biome, so no trees generate.
-* <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/3/37/Red_Concrete.png/revision/latest?cb=20200317202856"  width="20" height="20"> RED: **Failed Generation**. An error ocurred during generation, usually caused by a missing jocode.
-* <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/a1/Purple_Concrete.png/revision/latest?cb=20200317200957"  width="20" height="20"> PURPLE: **No Soil**. This tree attempted to generate over the void
+* <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/3/37/Red_Concrete.png/revision/latest?cb=20200317202856"  width="20" height="20"> RED: **Failed Generation**. An error occurred during generation, usually caused by a missing jocode.
+* <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/a1/Purple_Concrete.png/revision/latest?cb=20200317200957"  width="20" height="20"> PURPLE: **No Soil**. This tree attempted to generate over the void.
+* <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d8/Black_Concrete.png/revision/latest?cb=20200224223008"  width="20" height="20"> BLACK: **No Tree**. The specified species is invalid, check for typos.
+
+The following colors should never show up as they signify a successful generation. If you do see them, something broke.
+* <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d3/White_Concrete.png/revision/latest?cb=20200317231855"  width="20" height="20"> WHITE: **Generated**. The tree generated successfully.
+* <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/40/Gray_Concrete.png/revision/latest?cb=20200315183909"  width="20" height="20"> GRAY: **Already Generated**. A tree was already there. (Rooty cave trees generate first)
