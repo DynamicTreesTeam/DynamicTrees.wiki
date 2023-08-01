@@ -54,6 +54,12 @@ In the below tag tables, the tag name is the raw name of the tag. The use descri
 <td></td>
 <td><a href="https://github.com/DynamicTreesTeam/DynamicTrees/tree/release/1.18.2/src/generated/resources/data/dynamictrees/tags/blocks/fungus_caps.json">fungus_caps.json</a></td>
 </tr>
+<tr>
+<td><code>dynamictrees:foliage</code></td>
+<td>Grass/flowers/etc that trees can replace during generation.</td>
+<td></td>
+<td><a href="https://github.com/DynamicTreesTeam/DynamicTrees/blob/release/1.18.2/src/generated/resources/data/dynamictrees/tags/blocks/foliage.json">foliage.json</a></td>
+</tr>
 </table>
 
 ### Foliage
