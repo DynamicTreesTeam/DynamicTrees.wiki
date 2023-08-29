@@ -12,7 +12,7 @@ First of all you will need the texture of the thin version of the rings. For exa
 
 - For Windows just download the first link, then extract the .rar using any program such as winrar or 7zip.
 Then navigate inside the folder and find the thickRings.exe file.
-- For Mac and Linux you will require having python installed and basic understanding of your OS' console. Download the second link then install the required libraries (numpy, cv2, tkinter). You will be then able to run the script through your console using the python3 command.
+- For Mac and Linux you will have to have python installed and basic understanding of your OS' console. Download the second link then install the required libraries (numpy, cv2, tkinter). You will be then able to run the script through your console using the python3 command.
 
 ## How to use
 To actually generate the thick rings texture, you can either just execute the script/.exe and wait for it to open the explorer to locate your thin rings texture, or instead drag the texture on top of the file to make it generate them automatically, this also works through a shortcut.
