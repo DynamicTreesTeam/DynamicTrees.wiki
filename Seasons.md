@@ -4,8 +4,32 @@ To activate this system install a mod that implements seasons, for example [Sere
 
 Fruit trees may bloom a few weeks before they fruit, growing flowers before fruits start to grow.
 
+## How seasons affect trees
+Having working seasons adds a huge amount of immersion, but it can also make the game a bit harder.
+The tree's behavior will depend on the type of biome, which can be either temperate or tropical.
+
+### Temperate biomes
+Tree growth will peak during summer and almost halt during winter, while seeds will drop most during fall.
+
+![image](https://github.com/DynamicTreesTeam/DynamicTrees/assets/6750207/fb3bfd9a-f0d9-462d-9265-e1b38a65b88a)
+
+For harvesting the leaves and chopping down trees there's a 15% season chance added year round on top of the factor. This is not shown on the graph.
+
+### Tropical biomes
+Growth rate remains at maximum during half of the year, but dips a bit between summer and autumn. (the reasoning behind this is that these are the dryer seasons)
+Meanwhile seeds also drop during the entire year but have a slightly lower rate during winter.
+
+![image](https://github.com/DynamicTreesTeam/DynamicTrees/assets/6750207/975ce370-8cc7-41a0-8e1b-0d452b17e3ac)
+
 ## Fruiting Seasons
 Different Dynamic Trees addons may implement different fruits, each fruit has its own fruiting season based on an offset away from summer (cycling back on 4).
+The fruiting season may not match the tree's growing season, as trees will still grow faster during summer and stop growing during winter.
+
+These graphs show the fruit production rate for temperate and tropical biomes with the default fruiting offset (0, which is summer).
+Fruits with other offsets will have a similar graph but with peaks and valleys aligned with their preferred season.
+
+![image](https://github.com/DynamicTreesTeam/DynamicTrees/assets/6750207/50320282-ef27-4941-88c2-3062a25b4c09)
+
 Based on average growth rates of real life fruits, here is a list of fruits with their offsets.
 
 | Fruit Name    | Fruiting Season           | Offset Value | Example Addons                    |
