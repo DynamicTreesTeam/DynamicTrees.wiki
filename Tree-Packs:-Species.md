@@ -12,7 +12,7 @@ The following properties can be included:
   - `"leaves_properties"`: What leaves properties will be used. They must first be defined in the [Leaves Properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties) folder. (By default it will be the family's common leaves)
   - `"mega_species"`: The species' mega variant, if it has one. (Default: none)
   - `"can_bone_meal_tree"`: Whether bonemeal can be used to grow the tree. (Default: true)
-  - `"acceptable_soils"`: A list of the soil tags this tree can be planted on. (Default: `["dirt_like"]`)
+  - `"acceptable_soils"`: A list of the [soil categories](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Soil-Properties) this tree can be planted on. (Default: `["dirt_like"]`)
   - `"features"`: An array of the [generation features](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-Species#gen-features) of this species.
   - `"does_rot"`: Whether the tree branches decay when the conditions aren't feasible. (Default: true)
 - Growth properties
@@ -48,7 +48,7 @@ The following properties can be included:
   - `"inherit_fruiting_offset_to_pods"`: If set to true, the `"seasonal_fruiting_offset"` will be inherited to the pods' `"season_offset"`. (Default: false)
 - Generation
   - `"world_gen_leaf_map_height"`: The maximum height for which leaves will be placed during world gen. Must be increased for huge trees. (Default: 32)
-  - `"world_gen_acceptable_soils"`: A list of soil tags that will be checked for world gen instead of `"acceptable_soils"`. (Default: none)
+  - `"world_gen_acceptable_soils"`: A list of [soil categories](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Soil-Properties) that will be checked for world gen instead of `"acceptable_soils"`. (Default: none)
   - `"common_override"`: A list of biomes for which this species will override the family's common species configuration. All trees planted in this biome will automatically become this species instead. (Default: none)
   - `"perfect_biomes"`: A list of biomes for which suitability will always be 1.0 (the max value), despite the environmental factors. (Default: none)
 
