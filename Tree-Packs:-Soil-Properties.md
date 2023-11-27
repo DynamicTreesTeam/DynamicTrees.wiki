@@ -1,14 +1,15 @@
 ## What is it
 The `soil_properties` folder contains JSON files that define the properties of leaves. When a tree is planted, the block it was planted on will turn into a rooty version of itself to control the tree. In turn, defining these properties defines what blocks trees are allowed to be planted on.
-## Soil tags
-Soil tags are short strings in the format of `dirt_like`, `sand_like`, etc. That define a coherent group of soils a tree can be planted on.
-These tags are created when a Soil Properties file contains them, and any species can use them, even between addons.
+## Soil categories
+Soil categories are short strings in the format of `dirt_like`, `sand_like`, etc. That define a coherent group of soils a tree can be planted on.
+These categories are created when a Soil Properties file contains them, and any species can use them, even between addons.
+**Important**: These are not block tags, fields that require a soil category do not accept block tags, and viceversa.
 
 ## Properties
 
 The following properties MUST be included:
 * `"primitive_soil"`: The block the soil is made of. It will turn back into it when the tree is removed
-* `"acceptable_soils"`: The list of soil tags that this rooty soil belongs to.
+* `"acceptable_soils"`: The list of soil categories that this rooty soil belongs to. (not block tags)
 
 The following properties can be included:
 * `"type"`: Allows for custom behavior beyond these properties. The options are {`water, spreadable`}. More can be added by addons. (Default is none)
