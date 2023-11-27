@@ -5,7 +5,7 @@
 - [Growth Chambers](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Growth-Chambers)
 - [Thick Rings Textures](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Thick-Rings-Texture-Script)
 - [Tags](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tags)
-- [Seasons](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Fruit-Seasons)
+- [Seasons](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Seasons)
 
 ### Tree Packs
 [Introduction to Tree Packs](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs)
