@@ -17,6 +17,7 @@ For harvesting the leaves and chopping down trees there's a 15% season chance ad
 
 ### Tropical biomes
 Growth rate remains at maximum during half of the year, but dips a bit between summer and autumn. (the reasoning behind this is that these are the dryer seasons)
+
 Meanwhile seeds also drop during the entire year but have a slightly lower rate during winter.
 
 ![image](https://github.com/DynamicTreesTeam/DynamicTrees/assets/6750207/975ce370-8cc7-41a0-8e1b-0d452b17e3ac)
