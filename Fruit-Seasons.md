@@ -35,7 +35,6 @@ All of these values are just for reference, any offset can be modified through t
 <td>0.5</td>
 <td>DT-PHC, DT-PHC2</td>
 </tr>
-</table>
 
 <tr>
 <td>Apricot</td>
@@ -43,7 +42,6 @@ All of these values are just for reference, any offset can be modified through t
 <td>0</td>
 <td>DT-PHC, DT-PHC2</td>
 </tr>
-</table>
 
 <tr>
 <td>Avocado</td>
@@ -51,7 +49,6 @@ All of these values are just for reference, any offset can be modified through t
 <td>0</td>
 <td>DT-PHC, DT-PHC2</td>
 </tr>
-</table>
 
 <tr>
 <td>Banana</td>
@@ -59,7 +56,6 @@ All of these values are just for reference, any offset can be modified through t
 <td>null</td>
 <td>DT-PHC, DT-PHC2, Neapolitan</td>
 </tr>
-</table>
 
 <tr>
 <td>Breadfruit</td>
@@ -67,7 +63,6 @@ All of these values are just for reference, any offset can be modified through t
 <td>3</td>
 <td>DT-PHC, DT-PHC2</td>
 </tr>
-</table>
 
 <tr>
 <td>Candlenut</td>
@@ -75,7 +70,6 @@ All of these values are just for reference, any offset can be modified through t
 <td>0.5</td>
 <td>DT-PHC2</td>
 </tr>
-</table>
 
 <tr>
 <td>Cashew</td>
