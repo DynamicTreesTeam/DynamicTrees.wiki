@@ -4,4 +4,4 @@ To browse the wiki's pages please see the sidebar
 
 ***
 
-[(https://media.forgecdn.net/attachments/215/903/header.png)]
+![header](https://media.forgecdn.net/attachments/215/903/header.png)
