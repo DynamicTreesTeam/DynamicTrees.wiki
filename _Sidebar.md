@@ -1,13 +1,14 @@
 ## [Home](https://github.com/ferreusveritas/DynamicTrees/wiki/)
 
 ### Documentation
-- [What are JoCodes](https://github.com/ferreusveritas/DynamicTrees/wiki/JoCodes)
-- [Growth Chambers](https://github.com/ferreusveritas/DynamicTrees/wiki/Growth-Chambers)
-- [Thick Rings Textures](https://github.com/ferreusveritas/DynamicTrees/wiki/Thick-Rings-Texture-Script)
-- [Tags](https://github.com/ferreusveritas/DynamicTrees/wiki/Tags)
+- [What are JoCodes](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/JoCodes)
+- [Growth Chambers](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Growth-Chambers)
+- [Thick Rings Textures](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Thick-Rings-Texture-Script)
+- [Tags](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tags)
+- [Fruit Seasons](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Fruit-Seasons)
 
 ### Tree Packs
-[Introduction to Tree Packs](https://github.com/ferreusveritas/DynamicTrees/wiki/Tree-Packs)
+[Introduction to Tree Packs](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs)
 - [families](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Families)
 - [leaves_properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties)
 - [soil_properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Soil-Properties)
@@ -21,8 +22,8 @@
 - [world_gen](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-World-Generation)
 
 ### How it's Done
-- [1.12.2 World Generation](https://github.com/ferreusveritas/DynamicTrees/wiki/World-generation)
+- [1.12.2 World Generation](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/World-generation)
 
 ### Credits
-- [Translation](https://github.com/ferreusveritas/DynamicTrees/wiki/Translation-Credits)
+- [Translation](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Translation-Credits)
 
