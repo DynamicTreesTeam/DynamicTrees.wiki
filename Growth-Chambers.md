@@ -30,7 +30,9 @@ Note that this page is for generating codes in `1.16`. View [this](https://paste
 - Type `/tp 0 64 0` in chat, and fall to the ground.
 - Type `/setblock 0 ~ 0 computercraft:computer_command[facing=south]` in chat.
 - Get in front of new command computer (the screen looking face), and right click it.
-- Type and run `pastebin run szvTwvZQ` in the computer prompt.
+- Type and run the following command in the computer prompt.
+  - For 1.16 and under: `pastebin run szvTwvZQ`
+  - For 1.17 and above: `pastebin run z9PiHTF8`
 
 ## Basic Use
 - Wait for the chamber to generate and use the buttons on the monitors to set the species. 
