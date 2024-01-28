@@ -1,6 +1,6 @@
 Growth chambers allow you to automatically generate [JoCodes](https://github.com/ferreusveritas/DynamicTrees/wiki/JoCodes).
 
-Note that this page is for generating codes in `1.16`. View [this](https://pastebin.com/56a4Pa4t) Pastebin for `1.12`.
+Note that this page is for generating codes in `1.16` and above. View [this](https://pastebin.com/56a4Pa4t) Pastebin for `1.12`.
 
 ## Required Mods
 - [CC: Tweaked [Any]](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked)
@@ -31,8 +31,8 @@ Note that this page is for generating codes in `1.16`. View [this](https://paste
 - Type `/setblock 0 ~ 0 computercraft:computer_command[facing=south]` in chat.
 - Get in front of new command computer (the screen looking face), and right click it.
 - Type and run the following command in the computer prompt.
-  - For 1.16 and under: `pastebin run szvTwvZQ`
-  - For 1.17 and above: `pastebin run z9PiHTF8`
+  - For 1.18 and under: `pastebin run szvTwvZQ`
+  - For 1.19 and above: `pastebin run z9PiHTF8`
 
 ## Basic Use
 - Wait for the chamber to generate and use the buttons on the monitors to set the species. 
