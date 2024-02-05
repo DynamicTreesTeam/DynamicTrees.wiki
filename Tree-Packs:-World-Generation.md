@@ -50,7 +50,7 @@ All of these properties can be included within OR, AND, and NOT array objects, t
 
 For example:
 ```json
-select: {
+"select": {
   "AND": [
     { 
       "OR": [
@@ -62,7 +62,7 @@ select: {
     {
       "types": ["overworld", "!spooky", "!rare"] 
     }
-  ] 
+  ]
 }
 ```
 This selects biomes that are cold, snowy OR coniferous, AND that are of type overworld but NOT spooky AND NOT rare.
@@ -70,18 +70,18 @@ This selects biomes that are cold, snowy OR coniferous, AND that are of type ove
 However the default behavior of `"select"` allows for using a list which behaves exactly like the AND operator.
 That means that in this case using the AND operator is redundant and it can be simplified.
 ```json
-select: [
-    { 
-      "OR": [
-        {"type": "cold"}, 
-        {"type": "snowy"}, 
-        {"type": "coniferous"}
-      ]
-    },
-    {
-      "types": ["overworld", "!spooky", "!rare"] 
-    }
-  ] 
+"select": [
+  { 
+    "OR": [
+      {"type": "cold"}, 
+      {"type": "snowy"}, 
+      {"type": "coniferous"}
+    ]
+  },
+  {
+    "types": ["overworld", "!spooky", "!rare"] 
+  }
+] 
 ```
 
 </details>
