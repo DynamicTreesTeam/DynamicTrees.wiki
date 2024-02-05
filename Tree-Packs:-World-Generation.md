@@ -9,46 +9,94 @@ The simplest selector uses the `"name"` element to just select a specific biome 
 **A basic understanding of binary logic is heavily recommended to use the biome selectors to their fullest potential.**
 
 The basic elements for a selector are the following, by default when applied together they will behave like with an AND operation:
-* `"name"`: A biome name
-* `"type"`: A biome type from forge's biome dictionary (forge's biome tags)
-* `"category"`: A biome category (vanilla's version of biome tags)
+* `"name"`: The identifying name of a biome
+* `"tag"`: A biome tag
+  * 1.19.2 and above only
+* ~~`"type"`: A biome type from forge's biome dictionary (forge biome classification)~~
+  * Removed in version 1.19 and above, replaced by "tag".
+* ~~`"category"`: A biome category (vanilla biome classification)~~
+  * Removed in version 1.19 and above, replaced by "tag".
 
 The array elements allow for multiple values that apply together with as if an AND was used. 
-* `"tag"`: A biome tag 
 * `"names"`: An array of biome names
-* `"types"`: An array of biome types
 * `"tags"`: An array of biome tags
+  * 1.19.2 and above only
+* ~~`"types"`: An array of biome types~~
+  * Removed in version 1.19 and above, replaced by "tags".
 
 However these array elements apply together as if an OR was used.
 * `"names_or"`: An array of biome names
 
 <details>
-<summary>All of these names, types and categories can be reversed by using "!" (as not). </summary>
+<summary>
+
+#### Not operator
+All of these names, types, categories and tags can be reversed by using "!" (as not). 
+
+</summary>
 
 For example:
-* `"type": "!sandy"` any biome that is not of sandy type
+* `"tag": "!#is_sandy"` any biome that is not sandy
 * `"names": ["!minecraft:plains", "!minecraft:forest"]` Every biome except forest and plains.
 
 </details> 
 <details>
+<summary>
 
-<summary>Biome names can use regular expressions.</summary>
+#### Binary Operators 
+All of these properties can be included within OR, AND, and NOT array objects, to fully combine them in binary operation. 
+
+</summary>
+
+For example:
+```json
+select: {
+  "AND": [
+    { 
+      "OR": [
+        {"type": "cold"}, 
+        {"type": "snowy"}, 
+        {"type": "coniferous"}
+      ]
+    },
+    {
+      "types": ["overworld", "!spooky", "!rare"] 
+    }
+  ] 
+}
+```
+This selects biomes that are cold, snowy OR coniferous, AND that are of type overworld but NOT spooky AND NOT rare.
+
+However the default behavior of `"select"` allows for using a list which behaves exactly like the AND operator.
+That means that in this case using the AND operator is redundant and it can be simplified.
+```json
+select: [
+    { 
+      "OR": [
+        {"type": "cold"}, 
+        {"type": "snowy"}, 
+        {"type": "coniferous"}
+      ]
+    },
+    {
+      "types": ["overworld", "!spooky", "!rare"] 
+    }
+  ] 
+```
+
+</details>
+<details>
+<summary> 
+
+#### Regular Expresions
+Biome names can use regular expressions. 
+
+</summary>
 
 For example:
 * `"minecraft:.*"` will select all minecraft biomes
 * `".*hills.*"` will select any biome with "hills" in the name
 * `"!.*wooded.*"` will select every biome except those with "wooded" in the name
-
-</details>
-<details>
-
-<summary>All of these properties can be included within OR, AND, and NOT array objects, to fully combine them in binary operation. </summary>
-
-For example:
-```json
-"AND": [{"OR": [{"type": "cold"}, {"type": "snowy"}, {"type": "coniferous"}]},{"types": ["overworld", "!spooky", "!rare"]}]
-```
-This selects biomes that are cold, snowy OR coniferous, AND that are of type overworld but NOT spooky AND NOT rare
 
 </details>
 
