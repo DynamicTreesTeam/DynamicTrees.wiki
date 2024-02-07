@@ -38,3 +38,4 @@ Note that this page is for generating codes in `1.16` and above. View [this](htt
 - Wait for the chamber to generate and use the buttons on the monitors to set the species. 
 - Press `Start` and wait for the codes to generate (it will take a while to generate all the codes). 
 - Once they are done press the `Push` button to upload them to Pastebin (link in command computer console). 
+- Alternatively the files are already in your computer at `saves > [Your World] > computercraft > computer > 0`
