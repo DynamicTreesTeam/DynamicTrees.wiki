@@ -28,8 +28,8 @@
 - [Translation](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Translation-Credits)
 
 ### Addons
-| Mod Name                    | Download                                                                                                                                                                                                                         | 1.20 | 1.19 | 1.18 | 1.16 | 1.12 |
-|-----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|------|------|------|------|
+| Mod Name                    | Link | 1.20 | 1.19 | 1.18 | 1.16 | 1.12 |
+|-----------------------------|------|------|------|------|------|------|
 | Dynamic Trees Plus          | [![CF](https://static-beta.curseforge.com/images/favicon.ico)](https://www.curseforge.com/minecraft/mc-mods/dynamictreesplus) [![MR](https://modrinth.com/favicon.ico)](https://modrinth.com/mod/dynamictreesplus)               | ✔    | ✔    | ✔    | ✔    | -    |
 | Fruitful Fun                | [![CF](https://static-beta.curseforge.com/images/favicon.ico)](https://www.curseforge.com/minecraft/mc-mods/dynamic-trees-for-fruit-trees)                                                                                       | ✔    | ✔    | ✔    | ✔    | -    |
 | Biomes O' Plenty            | [![CF](https://static-beta.curseforge.com/images/favicon.ico)](https://www.curseforge.com/minecraft/mc-mods/dtbop) [![MR](https://modrinth.com/favicon.ico)](https://modrinth.com/mod/dynamic-trees-biomes-o-plenty)             | ✔    | ✔    | ✔    | ✔    | ✔    |
