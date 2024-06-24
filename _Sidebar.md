@@ -28,9 +28,9 @@
 - [Translation](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Translation-Credits)
 
 ### Addons
-| Mod Name                    | 1.20 | 1.19 | 1.18 | 1.16 | 1.12 | Links                                                                                                                                                                                                                         |
-|-----------------------------|------|------|------|------|------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Dynamic Trees Plus          | ✔    | ✔    | ✔    | ✔    | -    | [<img src="https://static-beta.curseforge.com/images/favicon.ico" width="20" height="20">](https://www.curseforge.com/minecraft/mc-mods/dynamictreesplus) [<img src="https://modrinth.com/favicon.ico" width="20" height="20">](https://modrinth.com/mod/dynamictreesplus) |
+| Mod Name                    | 1.20 | 1.19 | 1.18 | 1.16 | 1.12 | Links |
+|-----------------------------|------|------|------|------|------|-------|
+| Dynamic Trees Plus          | ✔    | ✔    | ✔    | ✔    | -    | [![CF](https://static-beta.curseforge.com/images/favicon.ico)](https://www.curseforge.com/minecraft/mc-mods/dynamictreesplus) [<img src="https://modrinth.com/favicon.ico" width="20" height="20">](https://modrinth.com/mod/dynamictreesplus) |
 | Fruitful Fun                | ✔    | ✔    | ✔    | ✔    | -    | [<img src="https://static-beta.curseforge.com/images/favicon.ico" width="20" height="20">](https://www.curseforge.com/minecraft/mc-mods/dynamic-trees-for-fruit-trees) |
 | Biomes O' Plenty            | ✔    | ✔    | ✔    | ✔    | ✔    | [<img src="https://static-beta.curseforge.com/images/favicon.ico" width="20" height="20">](https://www.curseforge.com/minecraft/mc-mods/dtbop) [<img src="https://modrinth.com/favicon.ico" width="20" height="20">](https://modrinth.com/mod/dynamic-trees-biomes-o-plenty) |
 | Terralith                   | ✔    | ✔    | ✔    | ✔    | -    | [<img src="https://static-beta.curseforge.com/images/favicon.ico" width="20" height="20">](https://www.curseforge.com/minecraft/mc-mods/dynamic-trees-terralith) |
