@@ -12,7 +12,7 @@ A list of addons is at the bottom of this page
 ✔ - An addon is available for that version
 
 ⬇️ - The original mod has native compatibility on that version
-| Mod Name                    	| Link                                                                                                                                                                                                                             	| 1.20 	| 1.19 	| 1.18 	| 1.16 	| 1.12 	|
+| Mod Name                    	| Link                                                                                                                                                                                                                             	| 1.20.1 	| 1.19.2 	| 1.18.2 	| 1.16.5 	| 1.12.2 	|
 |-----------------------------	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|------	|------	|------	|------	|------	|
 | Dynamic Trees Plus          	| [<img src="https://static-beta.curseforge.com/images/favicon.ico" width="20">](https://www.curseforge.com/minecraft/mc-mods/dynamictreesplus) [<img src="https://modrinth.com/favicon.ico" width="20">](https://modrinth.com/mod/dynamictreesplus)               	| ✔    	| ✔    	| ✔    	| ✔    	| -    	|
 | Beach Party                 	| [<img src="https://static-beta.curseforge.com/images/favicon.ico" width="20">](https://www.curseforge.com/minecraft/mc-mods/dynamic-trees-for-beachparty)                                                                                        	| ✔    	|      	| -    	| -    	| -    	|
