@@ -2,7 +2,7 @@
 
 To browse the wiki's pages please see the sidebar
 
-A list of addons is at the bottom of this page
+A list of addons is at the bottom of this page <br/>
 Use CTRL+F (Command+F on Mac) to search for a mod's name in the list.
 
 ***
