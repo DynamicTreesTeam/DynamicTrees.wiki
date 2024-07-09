@@ -33,6 +33,7 @@ Note that this page is for generating codes in `1.16` and above. View [this](htt
 - Type and run the following command in the computer prompt.
   - For 1.18 and under: `pastebin run szvTwvZQ`
   - For 1.19 and above: `pastebin run z9PiHTF8`
+    - Tip: Flip the lever on top for speed
 
 ## Basic Use
 - Wait for the chamber to generate and use the buttons on the monitors to set the species. 
