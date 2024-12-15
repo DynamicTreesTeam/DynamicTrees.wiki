@@ -31,6 +31,8 @@ Fruits with other offsets will have a similar graph but with peaks and valleys a
 
 ![image](https://github.com/DynamicTreesTeam/DynamicTrees/assets/6750207/50320282-ef27-4941-88c2-3062a25b4c09)
 
+The offset goes between 0 (inclusive) and 4 (exclusive) where each whole unit represents an entire season. Fractional values are allowed.
+
 Based on average growth rates of real life fruits, here is a list of fruits with their offsets.
 
 | Fruit Name    | Fruiting Season           | Offset Value | Example Addons                    |
