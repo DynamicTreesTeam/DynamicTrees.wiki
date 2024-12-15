@@ -70,7 +70,7 @@ implementation fg.deobf("com.ferreusveritas.dynamictrees:DynamicTrees-<mc versio
 implementation(fg.deobf("com.ferreusveritas.dynamictrees:DynamicTrees-<mc version>:<dt version>"))
 ```
 
-Replace `<mc_version>` with the desired MC version, and `<dt version>` with the desired DT version (generally the latest, which is currently `0.10.0-Beta25`). 
+Replace `<mc_version>` with the desired MC version, and `<dt version>` with the desired DT version (generally the latest is recommended). 
 
 Finally, refresh the Gradle project. 
 
