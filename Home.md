@@ -11,7 +11,9 @@ Use CTRL+F (Command+F on Mac) to search for a mod's name on the list.
 
 ## Dynamic Trees Addons
 ✔ - An addon is available for that version
+
 ⬇️ - The original mod has native compatibility on that version
+
 🔌 - Sinytra connector is required
 | Mod Name                    	| Link                                 | 1.20.1 	| 1.19.2 	| 1.18.2 	| 1.16.5 	| 1.12.2 	|
 |-----------------------------	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|------	|------	|------	|------	|------	|
