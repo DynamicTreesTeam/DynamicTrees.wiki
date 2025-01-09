@@ -131,7 +131,7 @@ By default, Dynamic Trees includes a vast array of these generation features tha
 <li><code>"shroomlight"</code>: This feature generates a block under branches just like shroomlight in nether fungi trees.
   <details><summary>properties:</summary>
 
-  * `"shroomlight_block"`: The block that gets generated. (Default: `minecraft:shroomlight`)
+  * `"shroomlight"`: The block that gets generated. (Default: `minecraft:shroomlight`)
   * `"max_height"`: The maximum height that a block will be placed on. (Default: 32)
   * `"place_chance"`: The chance for a block to be placed on each attempt. (Default: 0.4)
   * `"max_count"`: The maximum ammount of blocks. (Default: 4)
