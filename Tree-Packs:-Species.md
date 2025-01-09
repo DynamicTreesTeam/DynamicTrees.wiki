@@ -123,7 +123,7 @@ By default, Dynamic Trees includes a vast array of these generation features tha
 <li><code>"bee_nest"</code>: This feature adds a chance to generate bee nests under the branches of the tree.
   <details><summary>properties:</summary>
 
-  * `"nest_block"`: The block that gets generated. (Default: `minecraft:bee_nest`)
+  * `"nest"`: The block that gets generated. (Default: `minecraft:bee_nest`)
   * `"max_height"`: The maximum height that a nest block will be placed on. (Default: 32)
   * `"max_count"`: The maximum ammount of nests. (Default: 1)
 
