@@ -15,7 +15,7 @@ Use CTRL+F (Command+F on Mac) to search for a mod's name on the list.
 ⬇️ - The original mod has native compatibility on that version
 
 🔌 - Sinytra connector is required
-| Mod Name                    	| Link                  | 1.20.1 	| 1.20.1 	| 1.19.2 	| 1.18.2 	| 1.16.5 	| 1.12.2 	|
+| Mod Name                    	| Link                  | 1.21.1 	| 1.20.1 	| 1.19.2 	| 1.18.2 	| 1.16.5 	| 1.12.2 	|
 |-----------------------------	|-----------------------------------------------------------------------|------	|------	|------	|------	|------	|------	|
 | Dynamic Trees Plus          	| [<img src="https://static-beta.curseforge.com/images/favicon.ico" width="20">](https://www.curseforge.com/minecraft/mc-mods/dynamictreesplus) [<img src="https://modrinth.com/favicon.ico" width="20">](https://modrinth.com/mod/dynamictreesplus)               	         | ✔    	| ✔    	| ✔    	| ✔    	| ✔    	| -    	|
 | Alex's Mobs                 	| [<img src="https://static-beta.curseforge.com/images/favicon.ico" width="20">](https://www.curseforge.com/minecraft/mc-mods/dynamic-trees-alexs-mobs)                                                                          |      	| ✔    	|      	|      	|      	| -    	|
