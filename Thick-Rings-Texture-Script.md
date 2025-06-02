@@ -1,3 +1,5 @@
+#This page is deprecated as of 1.21.1. From this version on the textures for thick rings is automatically generated once again
+
 In 1.12, the texture for thick rings was dynamically generated and use within the game.
 However in 1.16 the strict limitations put onto texture managment has made this a challenging task to achieve.
 Until this is successfully implemented we have come up with a way to continue using thick rings without generating a texture during run time so that addon developers can continue creating their own thick trees.
