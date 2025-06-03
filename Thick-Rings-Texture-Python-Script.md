@@ -1,4 +1,6 @@
-The following python script can be executed to generate the textures for the thick rings from a base texture
+The following python script can be executed to generate the textures for the thick rings from a base texture.
+
+An explanation on how to use it can be found [here](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Thick-Rings-Texture-Script).
 
 ```python
 import tkinter as tk
