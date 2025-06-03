@@ -6,7 +6,7 @@ Until this is successfully implemented we have come up with a way to continue us
 
 ## Files
 - [.exe for windows](https://cdn.discordapp.com/attachments/747504075515494510/812952578018508810/ThickRingsGenerator.rar)
-- [source python for other OS](https://cdn.discordapp.com/attachments/747504075515494510/813067415776526376/thickRings.py)
+- [Python script code](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Thick-Rings-Texture-Python-Script)
 
 ## Setup
 First of all you will need the texture of the thin version of the rings. For example, for oak, this is located in Minecraft's assets inside
