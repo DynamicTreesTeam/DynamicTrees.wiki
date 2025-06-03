@@ -1,6 +1,6 @@
 The following python script can be executed to generate the textures for the thick rings from a base texture
 
-```
+```python
 import tkinter as tk
 from tkinter import filedialog
 from enum import Enum
