@@ -229,11 +229,11 @@ This feature is deprecated and it is recommended to create a bush species instea
   * `"only_world_gen"`: Whether the feature should only be applied in world gen. (default: false)
 
 </details></li>
-<li><code>"alt_leaves"</code>: Makes a percentage of the tree's leaves change into another type of leaves. Either "alt_leaves" or "alt_leaves_block" is <b>required</b>.
+<li><code>"alt_leaves"</code>: Makes a percentage of the tree's leaves change into another type of leaves. Either "alternative_leaves" or "alternative_leaves_block" is <b>required</b>.
   <details><summary>properties:</summary>
 
-  * `"alt_leaves"`: The leaves properties that will be used. They must first be defined in the [leaves properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties) folder.
-  * `"alt_leaves_block"`: Alternatively, instead of using leaves properties a simple block can be used.
+  * `"alternative_leaves"`: The leaves properties that will be used. They must first be defined in the [leaves properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties) folder.
+  * `"alternative_leaves_block"`: Alternatively, instead of using leaves properties a simple block can be used.
   * `"place_chance"`: The chance on every attempt that random leaf block will be swapped for the alt leaves. (Default: 0.5)
   * `"quantity"`: The amount of leaves that will be attempted to be swapped on every pulse. (Default: 5)
 
