@@ -5,7 +5,7 @@ However in 1.16 the strict limitations put onto texture managment has made this 
 Until this is successfully implemented we have come up with a way to continue using thick rings without generating a texture during run time so that addon developers can continue creating their own thick trees.
 
 ## Files
-- [.exe for windows](https://cdn.discordapp.com/attachments/747504075515494510/812952578018508810/ThickRingsGenerator.rar)
+- [.exe for windows](https://github.com/supermassimo/ThickRingsScript/archive/refs/tags/0.1.0.zip)
 - [Python script code](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Thick-Rings-Texture-Python-Script)
 
 ## Setup
