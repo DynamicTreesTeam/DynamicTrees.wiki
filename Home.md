@@ -11,7 +11,9 @@ Use CTRL+F (Command+F on Mac) to search for a mod's name on the list.
 
 ## Dynamic Trees Addons
 🦊 - An addon is available for that version on neoforge
+
 🔨 - An addon is available for that version on forge
+
 🧣 - An addon is available for that version on fabric
 
 ⬇️ - The original mod has native compatibility on that version
