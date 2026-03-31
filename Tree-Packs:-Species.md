@@ -16,12 +16,12 @@ The following properties can be included:
   - `"features"`: An array of the [generation features](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-Species#gen-features) of this species.
   - `"does_rot"`: Whether the tree branches decay when the conditions aren't feasible. (Default: true)
 - Growth properties
-  - `"tapering"`: How much the tree thickens per block from the branches to the base.
-  - `"up_probability"`: When calculating the probability maps, the chance for a branch to prefer to go upwards.
-  - `"signal_energy"`: The energy that each growth signal starts with. It defines the max size of the tree from trunk to tips.
-  - `"soil_longevity"`: The number of pulses in average that it takes to lower the soil's fertility.
+  - `"tapering"`: How much the tree thickens per block from the branches to the base. (Default: 0.3)
+  - `"up_probability"`: When calculating the probability maps, the chance for a branch to prefer to go upwards. (Default: 2)
+  - `"signal_energy"`: The energy that each growth signal starts with. It defines the max size of the tree from trunk to tips. (Default: 16.0)
+  - `"soil_longevity"`: The number of pulses in average that it takes to lower the soil's fertility. (Default: 8)
   - `"growth_rate"`: A multiplier of how fast the tree grows. (Default: 1.0)
-  - `"lowest_branch_height"`: The lowest block height branches will start growing away from the trunk.
+  - `"lowest_branch_height"`: The lowest block height branches will start growing away from the trunk. (Default: 3)
   - `"max_branch_radius"`: The maximum radius of any branch of this species. Must be equal or lower to the Family's max radius. (Default: 8)
   - `"growth_logic_kit"`: The custom logic kit used to shape the tree as it grows. By default options are {`null, dark_oak, conifer, jungle, nether_fungus, palm`}. More can be added by addons. (Default: `null`)
   - `"environment_factors"`: The [environmental factor multipliers](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-Species#environment-factors) of the species. 
