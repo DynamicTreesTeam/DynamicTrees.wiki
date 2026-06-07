@@ -25,9 +25,11 @@ The following properties can be included:
   - `"lowest_branch_height"`: The lowest block height branches will start growing away from the trunk. (Default: 3)
   - `"max_branch_radius"`: The maximum radius of any branch of this species. Must be equal or lower to the Family's max radius. (Default: 8)
   - `"growth_logic_kit"`: The custom logic kit used to shape the tree as it grows. By default options are {`null, dark_oak, conifer, jungle, nether_fungus, palm`}. More can be added by addons. (Default: `null`)
-  - `"environment_factors"`: The [environmental factor multipliers](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-Species#environment-factors) of the species. 
+  - ~~`"environment_factors"`: The [environmental factor multipliers](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-Species#environment-factors) of the species.~~
+    - Removed in 1.20.1. Replaced by `preferred_climate`
   - `"acceptable_growth_blocks"`: An array of blocks that the tree can only grow on. When left empty it will not have this requirement. (Default: none)
-  - `"seasonal_growth_offset"`: [When a season mod is installed] The offset from summer that the species is on season for growth. Affects growth speed. (Min: 0.0, Max: 4.0, Default: 0.0)
+  - ~~`"seasonal_growth_offset"`: [When a season mod is installed] The offset from summer that the species is on season for growth. Affects growth speed. (Min: 0.0, Max: 4.0, Default: 0.0)~~
+    - Removed in 1.20.1. Replaced by `seasonal_offsets`
 - Seed and saplings
   - `"seed"`: The seed item, if a custom one is being used. (By default its generated on its own)
   - `"generate_seed"`: Whether a seed should be created for this species. (Default: true)
@@ -40,18 +42,23 @@ The following properties can be included:
   - `"sapling_grows_naturally"`: Whether the sapling can grow on its own without using bonemeal. (Default: true)
   - `"primitive_sapling"`: A [sapling recipe](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-Species#sapling-recipes) to obtain the seed from the sapling or vice-versa.
   - `"primitive_saplings"`: An array of [sapling recipes](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-Species#sapling-recipes) to obtain the seed from the sapling or vice-versa.
-  - `"seasonal_seed_drop_offset"`: [When a season mod is installed] The offset from summer that the species is on season for voluntarily dropping seeds. Affects expansion of forests. (Min: 0.0, Max: 4.0, Default: 0.0)
+  - ~~`"seasonal_seed_drop_offset"`: [When a season mod is installed] The offset from summer that the species is on season for voluntarily dropping seeds. Affects expansion of forests. (Min: 0.0, Max: 4.0, Default: 0.0)~~
+    - Removed in 1.20.1. Replaced by `seasonal_offsets`
 - Fruits and pods
   - `"fruits"`: A list of all the fruits assigned to this species. The `fruit` [feature](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-Species#gen-features) must still be added for fruit to generate. (Default: none)
   - `"pods"`: A list of all the pods assigned to this species. The `pod` [feature](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-Species#gen-features) must still be added for pods to generate. (Default: none)
-  - `"seasonal_fruiting_offset"`: [When a season mod is installed] The offset from summer that the species is on season for generating fruit. Affects fruit/pod production. (Min: 0.0, Max: 4.0, Default: 0.0)
-  - `"inherit_fruiting_offset_to_fruits"`: If set to true, the `"seasonal_fruiting_offset"` will be inherited to the fruits' `"season_offset"`. (Default: false)
-  - `"inherit_fruiting_offset_to_pods"`: If set to true, the `"seasonal_fruiting_offset"` will be inherited to the pods' `"season_offset"`. (Default: false)
+  - ~~`"seasonal_fruiting_offset"`: [When a season mod is installed] The offset from summer that the species is on season for generating fruit. Affects fruit/pod production. (Min: 0.0, Max: 4.0, Default: 0.0)~~
+    - Removed in 1.20.1. Replaced by `seasonal_offsets`
+  - ~~`"inherit_fruiting_offset_to_fruits"`: If set to true, the `"seasonal_fruiting_offset"` will be inherited to the fruits' `"season_offset"`. (Default: false)~~
+    - Removed in 1.20.1. Now always true
+  - ~~`"inherit_fruiting_offset_to_pods"`: If set to true, the `"seasonal_fruiting_offset"` will be inherited to the pods' `"season_offset"`. (Default: false)~~
+    - Removed in 1.20.1. Now always true
 - Generation
   - `"world_gen_leaf_map_height"`: The maximum height for which leaves will be placed during world gen. Must be increased for huge trees. (Default: 32)
   - `"world_gen_acceptable_soils"`: A list of [soil categories](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Soil-Properties) that will be checked for world gen instead of `"acceptable_soils"`. (Default: none)
   - `"common_override"`: A list of biomes for which this species will override the family's common species configuration. All trees planted in this biome will automatically become this species instead. (Default: none)
-  - `"perfect_biomes"`: A list of biomes for which suitability will always be 1.0 (the max value), despite the environmental factors. (Default: none)
+  - ~~`"perfect_biomes"`: A list of biomes for which suitability will always be 1.0 (the max value), despite the environmental factors. (Default: none)~~
+    - Removed in 1.20.1. Replaced by `preferred_climate`
 
 ### Gen Features
 Generation features are additional things added to trees either during world generation or when growing naturally.
