@@ -2,6 +2,28 @@
 The `world_gen` folder should contain two files. 
 `default.json` handles the generation of dynamic trees for each biome in the terrain, while `feature_cancellers.json` handles applying **cancellers**, which disable existing generation of non-dynamic features such as trees, mushrooms, nether fungi, or similar.
 
+## Files
+
+### default.json
+This file contains an array of elements, each handling a case of biomes where Dynamic Trees will be generated.
+* `"select"`: The biomes selected to apply these cancellers to. Must be a valid [biome selector](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-World-Generation#biome-selectors)
+* `"apply"`: An object, or an array of objects with the properties `species`, `density` and `chance`.
+  * `"species"`: A single species id or a [species selector](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-World-Generation#species-selectors).
+  * `"density"`: A number or a [function](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-World-Generation#density-functions) to configure the radii of the trees that generate. A higher density means smaller trees more packed together, a lower density produces larger trees spaced apart more.
+  * `"chance"`: A number between 0 and 1 that defines the chance for a tree to generate on each valid spot.
+
+It is important to note that depending on how the species selector is set up, the generation could be either completely replaced OR the new trees can be added to the existing pool.
+
+### feature_cancellers.json
+This file contains an array of elements, each handling a case where cancellers should be applied.
+Every element must have these properties:
+* `"select"`: The biomes selected to apply these cancellers to. Must be a valid [biome selector](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-World-Generation#biome-selectors).
+* `"cancellers"`: An object, or an array of objects with the properties `type` and `namespace`.
+  * `"type"`: The canceller itself, must be an option from an existing [registered canceller](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-World-Generation#cancellers).
+  * `"namespace"`: The namespace of the feature, vanilla features use `minecraft`.
+
+## Properties
+
 ### Biome Selectors
 A biome selector is a boolean operand that determines which biomes the following generation/cancellation will be applied to.
 The simplest selector uses the `"name"` element to just select a specific biome by name.
@@ -100,6 +122,8 @@ For example:
 * `".*hills.*"` will select any biome with "hills" in the name
 * `"!.*wooded.*"` will select every biome except those with "wooded" in the name
 
+**This currently does not work with tags.**
+
 </details>
 
 ### Species Selectors
@@ -158,8 +182,49 @@ This selector will add a 1/10 chance for the a tree to be maple to a selected ex
 
 </details>
 
-### Density Functions
-//to-do
+### Density Selector
+Density is a function that determines the size of the radii of the trees that generate. This is using during the Poisson Disc generation, which means that some variables are not available during this step.
+
+Possible values:
+- Float between 0 and 1
+- Density Expression
+
+The range of density goes from 0 to 1, and this maps inversely to the radius of the discs placed. 
+For example, setting the density to 0 forces discs towards a radius 8 (maximum).
+Setting the density to 1 forces discs towards a radius of 2 (minimum).
+
+However the final radius is not exact, there is a small amount of randomness applied to the discs to avoid grid-looking generation.
+
+Examples:
+```json
+"density" : 0.2
+```
+Using an expression:
+```json
+"density" : "noise() / 2"
+```
+
+For more information on Density expressions visit the [Expressions](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Density-Chance-Expressions) page.
+
+### Chance Selector
+Chance is a function used to decide when or not to place a tree. Once the Poisson discs have already been placed and determined, the generator determines whether to place a tree or not based on the chance selector.
+
+Possible values:
+- Float between 0 and 1
+- Chance Expression
+
+If chance is 1, it will definitely be placed. If chance is 0 it will not be placed. If chance is 0.5 there is a 50% chance for a tree to be placed.
+
+Examples:
+```json
+"chance" : 0.5
+```
+Using an expression:
+```json
+"chance" : "simplex() * 4 "
+```
+
+For more information on Chance expressions visit the [Expressions](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Density-Chance-Expressions) page.
 
 ### Cancellers
 Feature cancellers detect and cancel features that generate in some specific way. Some mods take their own approach to generation, and thus a custom canceller might be needed to successfully remove the features from the world.
@@ -168,24 +233,6 @@ However these should cover the cases where vanilla features are used, or ones th
 
 By default, the cancellers provided by Dynamic Trees are {`tree, rooted_tree, mushroom, fungus`}. More can be added by other addons.
 Dynamic Trees Plus adds {`dynamictreesplus:cactus`} to cancel cacti.
-
-## default.json
-This file contains an array of elements, each handling a case of biomes where Dynamic Trees will be generated.
-* `"select"`: The biomes selected to apply these cancellers to. Must be a valid [biome selector](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-World-Generation#biome-selectors)
-* `"apply"`: An object, or an array of objects with the properties `species`, `density` and `chance`.
-  * `"species"`: A single species id or a [species selector](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-World-Generation#species-selectors).
-  * `"density"`: A number or a [function](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-World-Generation#density-functions) to configure the radii of the trees that generate. A higher density means smaller trees more packed together, a lower density produces larger trees spaced apart more.
-  * `"chance"`: A number between 0 and 1 that defines the chance for a tree to generate on each valid spot.
-
-It is important to note that depending on how the species selector is set up, the generation could be either completely replaced OR the new trees can be added to the existing pool.
-
-## feature_cancellers.json
-This file contains an array of elements, each handling a case where cancellers should be applied.
-Every element must have these properties:
-* `"select"`: The biomes selected to apply these cancellers to. Must be a valid [biome selector](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-World-Generation#biome-selectors).
-* `"cancellers"`: An object, or an array of objects with the properties `type` and `namespace`.
-  * `"type"`: The canceller itself, must be an option from an existing [registered canceller](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs%3A-World-Generation#cancellers).
-  * `"namespace"`: The namespace of the feature, vanilla features use `minecraft`.
 
 ## Debugging
 When working on world generation, it might be useful to enable the debug feature to find what issues are preventing your trees from generating how you want.
