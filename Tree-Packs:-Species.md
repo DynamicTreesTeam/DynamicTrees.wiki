@@ -1,4 +1,5 @@
 ## What is it
+The species folder contains the JSON files that define species in dynamic trees. A species defines the behavior for every particular tree. Every tree from the same species will behave using the exact same logic. It sets particular tree properties such as leaves block, the family it belongs to, growth rate, maximum energy, tapering, lowest branch height, growth logic, and more.
 
 ## Properties
 The following properties MUST be included:
