@@ -11,7 +11,7 @@ The simplest selector uses the `"name"` element to just select a specific biome 
 The basic elements for a selector are the following, by default when applied together they will behave like with an AND operation:
 * `"name"`: The identifying name of a biome
 * `"tag"`: A biome tag
-  * 1.19.2 and above only
+  * introduced in 1.19.2
 * ~~`"type"`: A biome type from forge's biome dictionary (forge biome classification)~~
   * Removed in version 1.19, replaced by "tag".
 * ~~`"category"`: A biome category (vanilla biome classification)~~
@@ -20,14 +20,14 @@ The basic elements for a selector are the following, by default when applied tog
 The array elements allow for multiple values that apply together with as if an AND was used. 
 * `"names"`: An array of biome names
 * `"tags"`: An array of biome tags
-  * >= 1.19.2
+  * introduced in 1.19.2
 * ~~`"types"`: An array of biome types~~
   * Removed in version 1.19, replaced by "tags".
 
 However these array elements apply together as if an OR was used.
 * `"names_or"`: An array of biome names
 * `"tags_or"`: An array of biome tags
-  * >= 1.19.2
+  * introduced in 1.19.2
 
 <details>
 <summary>
