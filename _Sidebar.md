@@ -20,6 +20,7 @@
   - [Environment Factors](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Species#environment-factors)
 - [jo_codes](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Jocodes)
 - [world_gen](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-World-Generation)
+  - [Expressions](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Density-Chance-Expressions)
 
 ### How it's Done
 - [1.12.2 World Generation](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/World-generation)
