@@ -221,8 +221,9 @@ Examples:
 ```
 Using an expression:
 ```json
-"chance" : "simplex() * 4 "
+"chance" : "simplex() * 4 - 2"
 ```
+This simplex noise example produces a generation of dense blobs of trees and empty clearings.
 
 For more information on Chance expressions visit the [Expressions](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Density-Chance-Expressions) page.
 
