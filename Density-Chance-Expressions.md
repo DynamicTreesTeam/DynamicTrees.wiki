@@ -15,10 +15,10 @@ Expressions can be extremely powerful if used correctly, here are a few simple e
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/470ce271-3b33-4f4a-a40e-d4dfbbb469e4" />
 
 ### chance: `if(is('birch'), 1, simplex()*4-2)`
-<img width="1920" height="1008" alt="image" src="https://github.com/user-attachments/assets/fbff0d80-9d84-4d3d-b078-dc2fea570fc9" />
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/fbff0d80-9d84-4d3d-b078-dc2fea570fc9" />
 
 ### density: `(sin((x/100) * pi) + 1)/2`
-<img width="1920" height="1008" alt="image" src="https://github.com/user-attachments/assets/0c65ba09-88e6-496c-acfe-2dfaaa070d66" />
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/0c65ba09-88e6-496c-acfe-2dfaaa070d66" />
 
 
 ## Using expressions
