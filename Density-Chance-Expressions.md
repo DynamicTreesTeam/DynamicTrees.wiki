@@ -7,19 +7,28 @@ To utilize the full power of this feature a basic notion of mathematics and nois
 Expressions can be extremely powerful if used correctly, here are a few simple examples to show when applied to chance.
 ### chance: `(sin((x/10) * pi) + 1)/2`
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/0db23f57-e2e5-428d-b8be-2b183c9c5580" />
+Using sin for this is probably not realistic, but it shows off the capabilities of this tool.
 
 ### chance: `simplex(x/256,0,z/256)*4-2`
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/d8f237a4-110e-4d79-b391-eb048ddc94da" />
+As we will see, the noise functions can accept parameters to modify their sampling rate, as well as be scaled and offset to achieve different effects. In this case, the range has been moved to -2 ~ 2, which then gets clamped to 0-1 by the selector.
 
 ### chance: `map(y, 63, 120, 1, 0)`
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/470ce271-3b33-4f4a-a40e-d4dfbbb469e4" />
+This shows both the use of the map function and how the variables can be used for more than sampling noise. Here the chance ranges from 1 at sea-level to 0 at y=120, making for some pretty bald looking mountains and hills while valleys remain lush and full.
 
 ### chance: `if(is('birch'), 1, simplex()*4-2)`
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/fbff0d80-9d84-4d3d-b078-dc2fea570fc9" />
+The is() function selects for a range of species, allowing you to give different species different chances. 
 
 ### density: `(sin((x/100) * pi) + 1)/2`
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/0c65ba09-88e6-496c-acfe-2dfaaa070d66" />
+All examples we have seen are applying expressions to densities, but let's not forget that they can be applied to density as well.
 
+The density selector however does not have access to the following:
+- y coordinate: The disc has not been placed yet so the height is not defined.
+- radius: Density is what defines this value, so logically it does not exist yet.
+- is() function: Species are selected after this step as well.
 
 ## Using expressions
 Using expressions is simple, one must only write the mathematical operation in the usual notation. The result of this operation should be between 0 and 1 (higher values are capped to 1 and lower values are capped to 0).
