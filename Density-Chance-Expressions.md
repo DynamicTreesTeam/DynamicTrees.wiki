@@ -73,7 +73,7 @@ These variables can be used almost anywhere* inside an expression and allow samp
   - Can only be used by Chance expressions, in Density expressions radius is always 0.
 - `pi`: The constant pi.
 
-* Variables cannot be used inside the `seed` and `octave` parameters of the noise functions.
+\* Variables cannot be used inside the `seed` and `octave` parameters of the noise functions.
 
 ### Functions
 Functions take a certain amount of parameters and return a value based on the operation done.
