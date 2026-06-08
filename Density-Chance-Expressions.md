@@ -23,7 +23,7 @@ The is() function selects for a range of species, allowing you to give different
 
 ### density: `(sin((x/100) * pi) + 1)/2`
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/0c65ba09-88e6-496c-acfe-2dfaaa070d66" />
-All examples we have seen are applying expressions to densities, but let's not forget that they can be applied to density as well.
+All examples we have seen are applying expressions to chance, but let's not forget that they can be applied to density as well.
 
 The density selector however does not have access to the following:
 - y coordinate: The disc has not been placed yet so the height is not defined.
