@@ -4,7 +4,7 @@ As mentioned in the [world_gen](https://github.com/DynamicTreesTeam/DynamicTrees
 To utilize the full power of this feature a basic notion of mathematics and noise maps is expected.
 
 ## Examples
-Expressions can be extremely powerful if used correctly, here are a few simple examples to show when applied to chance.
+Expressions can be extremely powerful if used correctly, here are a few simple examples to show what they can do.
 ### chance: `(sin((x/10) * pi) + 1)/2`
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/0db23f57-e2e5-428d-b8be-2b183c9c5580" />
 Using sin for this is probably not realistic, but it shows off the capabilities of this tool.
