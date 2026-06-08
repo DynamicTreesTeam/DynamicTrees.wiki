@@ -51,26 +51,20 @@ However these array elements apply together as if an OR was used.
 * `"tags_or"`: An array of biome tags
   * introduced in 1.19.2
 
-<details>
-<summary>
-
 #### Not operator
-All of these names, types, categories and tags can be reversed by using "!" (as not). 
-
-</summary>
+<details>
+<summary>All of these names, types, categories and tags can be reversed by using "!" (as not). </summary>
 
 For example:
 * `"tag": "!#is_sandy"` any biome that is not sandy
 * `"names": ["!minecraft:plains", "!minecraft:forest"]` Every biome except forest and plains.
 
 </details> 
-<details>
-<summary>
 
 #### Binary Operators 
-All of these properties can be included within OR, AND, and NOT array objects, to fully combine them in binary operation. 
+<details>
 
-</summary>
+<summary>All of these properties can be included within OR, AND, and NOT array objects, to fully combine them in binary operation. </summary>
 
 For example:
 ```json
@@ -109,13 +103,11 @@ That means that in this case using the AND operator is redundant and it can be s
 ```
 
 </details>
-<details>
-<summary> 
 
 #### Regular Expresions
-Biome names can use regular expressions. 
 
-</summary>
+<details>
+<summary> Biome names can use regular expressions.</summary>
 
 For example:
 * `"minecraft:.*"` will select all minecraft biomes
@@ -181,6 +173,7 @@ For example:
 This selector will add a 1/10 chance for the a tree to be maple to a selected existing pool of generation. The other 9/10 trees will be whatever was previously set up to generate. 
 
 </details>
+<details>
 
 <summary>To extend an incomplete pool of species</summary>
 
@@ -283,7 +276,7 @@ The color of the block in the center of the disc will show you WHY a tree failed
 * <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/8/8b/Yellow_Concrete.png/revision/latest?cb=20200317232054"  width="20" height="20"> YELLOW: **Unhandled Biome**. No worldgen file defines what to do with this biome, so no trees generate.
 * <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/3/37/Red_Concrete.png/revision/latest?cb=20200317202856"  width="20" height="20"> RED: **Failed Generation**. An error occurred during generation, usually caused by a missing jocode.
 * <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/a1/Purple_Concrete.png/revision/latest?cb=20200317200957"  width="20" height="20"> PURPLE: **No Soil**. This tree attempted to generate over the void.
-* <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d8/Black_Concrete.png/revision/latest?cb=20200224223008"  width="20" height="20"> BLACK: **No Tree**. The specified species is invalid, check for typos.
+* <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d8/Black_Concrete.png/revision/latest?cb=20200224223008"  width="20" height="20"> BLACK: **No Tree**. The species selector fell back to no trees, caused by an incomplete distribution of weights (<100%).
 
 The following colors should never show up as they signify a successful generation. If you do see them, something broke.
 * <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d3/White_Concrete.png/revision/latest?cb=20200317231855"  width="20" height="20"> WHITE: **Generated**. The tree generated successfully.
