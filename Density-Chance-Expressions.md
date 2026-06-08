@@ -3,6 +3,24 @@ As mentioned in the [world_gen](https://github.com/DynamicTreesTeam/DynamicTrees
 
 To utilize the full power of this feature a basic notion of mathematics and noise maps is expected.
 
+## Examples
+Expressions can be extremely powerful if used correctly, here are a few simple examples to show when applied to chance.
+### chance: `(sin((x/10) * pi) + 1)/2`
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/0db23f57-e2e5-428d-b8be-2b183c9c5580" />
+
+### chance: `simplex(x/256,0,z/256)*4-2`
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/d8f237a4-110e-4d79-b391-eb048ddc94da" />
+
+### chance: `map(y, 63, 120, 1, 0)`
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/470ce271-3b33-4f4a-a40e-d4dfbbb469e4" />
+
+### chance: `if(is('birch'), 1, simplex()*4-2)`
+<img width="1920" height="1008" alt="image" src="https://github.com/user-attachments/assets/fbff0d80-9d84-4d3d-b078-dc2fea570fc9" />
+
+### density: `(sin((x/100) * pi) + 1)/2`
+<img width="1920" height="1008" alt="image" src="https://github.com/user-attachments/assets/0c65ba09-88e6-496c-acfe-2dfaaa070d66" />
+
+
 ## Using expressions
 Using expressions is simple, one must only write the mathematical operation in the usual notation. The result of this operation should be between 0 and 1 (higher values are capped to 1 and lower values are capped to 0).
 
@@ -68,13 +86,16 @@ Functions take a certain amount of parameters and return a value based on the op
 - `perlin(x,y,z,s,o1,o2,o3,...)`: Perlin noise. [(?)](https://en.wikipedia.org/wiki/Perlin_noise)
   - x y and z are the sampled coordinates. s is the noise seed. The o parameters are the octaves of the noise.
   - All parameters are optional. By default the coordinate values are divided by 128.
+
 - `simplex(x,y,z,s)`: Simplex noise. [(?)](https://en.wikipedia.org/wiki/Simplex_noise)
   - x y and z are the sampled coordinates. s is the noise seed. Simplex does not have octaves.
   - All parameters are optional. By default the coordinate values are divided by 128.
+
 - `noise(x,y,z,s,o1,o2,o3,...)`: PerlinSimplex noise. A hybrid noise used by Minecraft world generation. 
   - x y and z are the sampled coordinates. s is the noise seed. The o parameters are the octaves of the noise.
   - This noise does not sample the z coordinate so it goes unused. The parameter must still be included but will be ignored.
   - All parameters are optional. By default the coordinate values are divided by 128.
+
 #### Trigonometry
 - `sin(a)`: sine
 - `cos(a)`: cosine
