@@ -133,9 +133,9 @@ The species selector defines the species that will be selected to generate in a 
 
 <summary>To create or replace a pool of species</summary>
 
-In this instance the `"method"` parameter is optional as this is the default behavior.
+In this instance the `"method"` parameter is optional as this is the default behaviour.
 * `"random"`: An object where each species has a number that represents its weight in the pool.
-* `"method"`: Must be set to `replace` or not included altogether.
+* `"method"`: Can be set to `replace` or not included altogether.
 
 For example:
 ```json
@@ -164,9 +164,9 @@ is equivalent to:
 
 <summary>To add to an existing pool of species</summary>
 
-To add to an existing pool the `"method"` parameter must be `splice_before` or `splice_after`. and a `"..."` element MUST be added to the random object.
+To add to an existing pool the `"method"` parameter must be `splice_before`. and a `"..."` element MUST be added to the random object.
 * `"random"`: An object where each species has a number that represents its weight in the pool. `"..."` is the weight of the rest of the existing pool.
-* `"method"`: `splice_before` or `splice_after`.
+* `"method"`: `splice_before`.
 
 For example:
 ```json
@@ -179,6 +179,40 @@ For example:
       }
 ```
 This selector will add a 1/10 chance for the a tree to be maple to a selected existing pool of generation. The other 9/10 trees will be whatever was previously set up to generate. 
+
+</details>
+
+<summary>To extend an incomplete pool of species</summary>
+
+One can define an incomplete pool by using `"..."` in the base population of a biome. In that case, the population is considered incomplete and the remaining weight is passed through to no trees.
+Then, a Tree Pack author can use splice_after to fill out or populate the remaining space with their own species.
+* `"random"`: An object where each species has a number that represents its weight in the pool. `"..."` is the weight of the rest of the existing pool.
+* `"method"`: `splice_after`.
+
+For example, the base definition might populate only 50% of the biome leaving the rest free.
+```json
+"species" : {
+        "random" : {
+          "oak" : 1,
+          "..." : 1
+        }
+      }
+```
+Then one can use splice_after to fill out the remaining generation:
+```json
+"species" : {
+        "method" : "splice_after",
+        "random" : {
+          "birch" : 1,
+          "spruce" : 1
+        }
+      }
+```
+This biome will then be populated, in this example by 50% oak, 25% birch and 25% spruce.
+
+In practice you will really rarely have to use this or see it used as it requires collaboration between addons/treepacks to first define an incomplete generation expecting it to be filled by another, and then use `splice_after` expecting the base generation to leave an empty portion of the weights to you.
+
+If `splice_after` is used on a biome that has already filled up 100% of it's weights then it will do nothing at all.
 
 </details>
 
