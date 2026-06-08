@@ -43,7 +43,7 @@ These variables can be used almost anywhere* inside an expression and allow samp
   - Can only be used by Chance expressions, in Density expressions y is always 0.
 - `z`: x coordinate. 
 - `radius`: The radius of the tree being generated.
-  - Can only be used by Chance expressions, in Density expressions y is always 0.
+  - Can only be used by Chance expressions, in Density expressions radius is always 0.
 - `pi`: The constant pi.
 
 ### Functions
@@ -63,6 +63,7 @@ Functions take a certain amount of parameters and return a value based on the op
 #### Logic
 - `if(c,t,f)`: Applies t if the conditional c is true, applies f otherwise.
 - `is(a,b,c,...)`: Given a list of species ids, it returns 1 if the species is included, 0 otherwise. Can have any number of parameters. 
+  - Can only be used by Chance expressions, in Density expressions species is always NULL_SPECIES.
 #### Noise
 - `perlin(x,y,z,s,o1,o2,o3,...)`: Perlin noise. [(?)](https://en.wikipedia.org/wiki/Perlin_noise)
   - x y and z are the sampled coordinates. s is the noise seed. The o parameters are the octaves of the noise.
