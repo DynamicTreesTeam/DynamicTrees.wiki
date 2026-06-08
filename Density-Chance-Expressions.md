@@ -35,7 +35,7 @@ Using expressions is simple, one must only write the mathematical operation in t
 
 All white space characters are ignored and the expression is case insensitive.
 
-If an invalid number is calculated (for example `"0/0"` or `"sqrt(-1)"`) then the expression will fail and default to 0.
+If an invalid number is calculated (for example `"0/0"` or `"sqrt(-1)"`) then the entire expression will fail and default to 0.
 
 ### Operators
 Operators are used in-order, with parameters left and right of them (except for unary operators, which only take a parameter on the right)
