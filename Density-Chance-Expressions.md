@@ -79,12 +79,12 @@ Functions take a certain amount of parameters and return a value based on the op
 - `min(a,b,c,...)`: Minimum value of all the parameters. Can have any number of parameters.
 - `max(a,b,c,...)`: Maximum value of all the parameters. Can have any number of parameters.
 - `avg(a,b,c,...)`: Average value of all the parameters. Can have any number of parameters.
-- `sqrt(a)`: Square root.
+- `sqrt(a)`: Square root of a.
 - `pow(a,b)`: b raised to the power of a. 
 - `exp(a)`: e raised to the power a. e is the euler number. 
 - `lerp(v,a,b)`: Linear interpolation of the value v from a to b. [(?)](https://en.wikipedia.org/wiki/Linear_interpolation)
 - `map(v,a1,b1,a2,b2)`: Maps the value v from the range a1,b1 to the range a2,b2. 
-- `clamp(v,a,b)`: Clamps the value v between 1 and b. 
+- `clamp(v,a,b)`: Clamps the value v between a and b. 
 - `abs(a)`: absolute value of a. If positive it stays the same, if negative it's flipped to be positive.
 - `log(a,b)`: The logarithm of a on base b. Parameter b is optional, if omitted the euler number e is used as the base.
 #### Logic
@@ -102,7 +102,7 @@ Functions take a certain amount of parameters and return a value based on the op
 
 - `noise(x,y,z,s,o1,o2,o3,...)`: PerlinSimplex noise. A hybrid noise used by Minecraft world generation. 
   - x y and z are the sampled coordinates. s is the noise seed. The o parameters are the octaves of the noise.
-  - This noise does not sample the z coordinate so it goes unused. The parameter must still be included but will be ignored.
+  - This noise does not sample the y coordinate so it goes unused. The parameter must still be included but will be ignored.
   - All parameters are optional. By default the coordinate values are divided by 128.
 
 #### Trigonometry
