@@ -98,16 +98,13 @@ Functions take a certain amount of parameters and return a value based on the op
 - `perlin(x,y,z,s,o1,o2,o3,...)`: Perlin noise. [(?)](https://en.wikipedia.org/wiki/Perlin_noise)
   - x y and z are the sampled coordinates. s is the noise seed. The o parameters are the octaves of the noise.
   - All parameters are optional. By default the coordinate values are divided by 128.
-
 - `simplex(x,y,z,s)`: Simplex noise. [(?)](https://en.wikipedia.org/wiki/Simplex_noise)
   - x y and z are the sampled coordinates. s is the noise seed. Simplex does not have octaves.
   - All parameters are optional. By default the coordinate values are divided by 128.
-
 - `noise(x,y,z,s,o1,o2,o3,...)`: PerlinSimplex noise. A hybrid noise used by Minecraft world generation. 
   - x y and z are the sampled coordinates. s is the noise seed. The o parameters are the octaves of the noise.
   - This noise does not sample the y coordinate so it goes unused. The parameter must still be included but will be ignored.
   - All parameters are optional. By default the coordinate values are divided by 128.
-
 #### Trigonometry
 - `sin(a)`: sine
 - `cos(a)`: cosine
